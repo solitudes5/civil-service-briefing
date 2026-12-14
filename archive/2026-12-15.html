@@ -1,0 +1,2346 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>公考晨间新闻简报 2026-12-15</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f6f7f9;
+      --panel: #ffffff;
+      --text: #1f2933;
+      --muted: #667085;
+      --line: #d9dee7;
+      --red: #b42318;
+      --blue: #1f5fbf;
+      --green: #087443;
+      --gold: #9a6700;
+      --shadow: 0 10px 24px rgba(16, 24, 40, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+      line-height: 1.6;
+    }
+    header {
+      background: #ffffff;
+      border-bottom: 1px solid var(--line);
+    }
+    .wrap { width: min(1180px, calc(100% - 32px)); margin: 0 auto; }
+    .topbar {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 24px;
+      padding: 28px 0 20px;
+      align-items: end;
+    }
+    h1 { margin: 0; font-size: clamp(26px, 3vw, 38px); line-height: 1.2; letter-spacing: 0; }
+    .sub { margin: 10px 0 0; color: var(--muted); font-size: 14px; }
+    .stats { display: grid; grid-template-columns: repeat(3, minmax(82px, 1fr)); gap: 10px; }
+    .stat { background: #f8fafc; border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; min-width: 92px; }
+    .stat strong { display: block; font-size: 22px; line-height: 1.2; }
+    .stat span { color: var(--muted); font-size: 12px; }
+    .controls {
+      display: grid;
+      grid-template-columns: minmax(180px, 1fr) auto;
+      gap: 12px;
+      padding: 0 0 18px;
+    }
+    input[type="search"] {
+      width: 100%;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 11px 12px;
+      font-size: 15px;
+      background: #fff;
+    }
+    .reset {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+      padding: 0 14px;
+      cursor: pointer;
+      color: var(--blue);
+      font-weight: 600;
+    }
+    main { padding: 20px 0 52px; }
+    .grid {
+      display: grid;
+      grid-template-columns: 260px minmax(0, 1fr);
+      gap: 20px;
+      align-items: start;
+    }
+    aside {
+      position: sticky;
+      top: 14px;
+      display: grid;
+      gap: 14px;
+    }
+    .panel {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+      padding: 14px;
+    }
+    .panel h2, .section-head h2 {
+      margin: 0;
+      font-size: 18px;
+      line-height: 1.3;
+      letter-spacing: 0;
+    }
+    nav a {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 8px 0;
+      color: var(--text);
+      text-decoration: none;
+      border-bottom: 1px solid #eef1f5;
+      font-size: 14px;
+    }
+    nav a:last-child { border-bottom: 0; }
+    nav span { color: var(--muted); }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .chip {
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: #fff;
+      padding: 6px 10px;
+      cursor: pointer;
+      color: var(--text);
+      font-size: 13px;
+    }
+    .chip.active { border-color: var(--blue); color: var(--blue); background: #eef5ff; }
+    .chip span { color: var(--muted); margin-left: 4px; }
+    .content { display: grid; gap: 18px; }
+    .section {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+      padding: 16px;
+    }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line);
+    }
+    .section-head span { color: var(--muted); font-size: 13px; }
+    .source-section {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+      padding: 16px;
+    }
+    .list { display: grid; gap: 10px; }
+    .item {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr);
+      gap: 12px;
+      border: 1px solid #e7ebf1;
+      border-radius: 8px;
+      padding: 12px;
+      background: #fff;
+    }
+    .item[hidden] { display: none; }
+    .rank {
+      width: 40px;
+      height: 40px;
+      display: grid;
+      place-items: center;
+      border-radius: 8px;
+      background: #fff4ed;
+      color: var(--red);
+      font-weight: 700;
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      color: var(--muted);
+      font-size: 12px;
+      margin-bottom: 4px;
+    }
+    .meta span {
+      border-right: 1px solid var(--line);
+      padding-right: 8px;
+    }
+    .meta span:last-child { border-right: 0; }
+    h3 { margin: 0; font-size: 17px; line-height: 1.45; letter-spacing: 0; }
+    h3 a { color: var(--text); text-decoration: none; }
+    h3 a:hover { color: var(--blue); text-decoration: underline; }
+    .item p { margin: 6px 0 0; color: #3b4654; font-size: 14px; }
+    .item .note { color: var(--gold); }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .tag {
+      font-size: 12px;
+      color: var(--green);
+      background: #ecfdf3;
+      border: 1px solid #b7e4c7;
+      border-radius: 999px;
+      padding: 2px 8px;
+    }
+    .study-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .study-list li {
+      border-left: 3px solid var(--blue);
+      background: #f8fafc;
+      padding: 10px 12px;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    .empty {
+      display: none;
+      padding: 18px;
+      text-align: center;
+      color: var(--muted);
+      background: #fff;
+      border: 1px dashed var(--line);
+      border-radius: 8px;
+    }
+    @media (max-width: 860px) {
+      .topbar, .controls, .grid { grid-template-columns: 1fr; }
+      aside { position: static; }
+      .stats { grid-template-columns: repeat(3, 1fr); }
+      .study-list { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 520px) {
+      .wrap { width: min(100% - 20px, 1180px); }
+      .stats { grid-template-columns: 1fr; }
+      .item { grid-template-columns: 1fr; }
+      .rank { width: 36px; height: 36px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="topbar">
+        <div>
+          <h1>公考晨间新闻简报</h1>
+          <p class="sub">2026-12-15 · 生成于 2026-12-15 00:44:55 北京时间 · 摘要为备考导向提炼，请以原文为准。</p>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>151</strong><span>收录条目</span></div>
+          <div class="stat"><strong>10</strong><span>来源分组</span></div>
+          <div class="stat"><strong>12</strong><span>考点标签</span></div>
+        </div>
+      </div>
+      <div class="controls">
+        <input id="search" type="search" placeholder="搜索标题、摘要、来源或标签">
+        <button class="reset" id="reset">重置筛选</button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap grid">
+    <aside>
+      <section class="panel">
+        <h2>来源导航</h2>
+        <nav><a href="#src--">新闻联播 <span>16</span></a>
+<a href="#src--">新华社 <span>50</span></a>
+<a href="#src--">中国政府网 <span>25</span></a>
+<a href="#src--">求是 <span>18</span></a>
+<a href="#src--">半月谈 <span>34</span></a>
+<a href="#src--">五个中心建设 <span>1</span></a>
+<a href="#src--">长三角一体化 <span>1</span></a>
+<a href="#src--">南方周末 <span>1</span></a>
+<a href="#src--">澎湃新闻 <span>3</span></a>
+<a href="#src--">专题 <span>2</span></a></nav>
+      </section>
+      <section class="panel">
+        <h2>考点标签</h2>
+        <div class="chips"><button class="chip" data-tag="申论素材">申论素材 <span>150</span></button>
+<button class="chip" data-tag="经济治理">经济治理 <span>20</span></button>
+<button class="chip" data-tag="民生社会">民生社会 <span>8</span></button>
+<button class="chip" data-tag="国际关系">国际关系 <span>7</span></button>
+<button class="chip" data-tag="法治治理">法治治理 <span>7</span></button>
+<button class="chip" data-tag="防汛救灾">防汛救灾 <span>4</span></button>
+<button class="chip" data-tag="党建干部">党建干部 <span>4</span></button>
+<button class="chip" data-tag="上海市情">上海市情 <span>4</span></button>
+<button class="chip" data-tag="科技强国">科技强国 <span>3</span></button>
+<button class="chip" data-tag="乡村振兴">乡村振兴 <span>3</span></button>
+<button class="chip" data-tag="生态文明">生态文明 <span>2</span></button>
+<button class="chip" data-tag="长三角一体化">长三角一体化 <span>1</span></button></div>
+      </section>
+    </aside>
+    <div class="content">
+      <section class="section">
+        <div class="section-head"><h2>今日头条 / 必读 10 条</h2><span>优先看这些</span></div>
+        <div class="list">
+        <article class="item" data-source="新闻联播" data-tags="防汛救灾|申论素材">
+          <div class="rank">01</div>
+          <div class="item-body">
+            <div class="meta"><span>新闻联播</span><span>2026-12-14</span><span>央视节目</span></div>
+            <h3><a href="https://tv.cctv.com/2026/12/14/VIDEOidz8jnQXsz5c4BgzfCZ261214.shtml" target="_blank" rel="noopener noreferrer">中央组织部从代中央管理党费中划拨7000万元 用于支持甘肃、宁夏2省区抗震救灾工作</a></h3>
+            <p>关注极端天气、防灾减灾和应急治理，适合积累“人民至上、生命至上”和基层动员素材。</p>
+            
+            <div class="tags"><span class="tag">防汛救灾</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="中国政府网" data-tags="经济治理|申论素材">
+          <div class="rank">02</div>
+          <div class="item-body">
+            <div class="meta"><span>中国政府网</span><span>2026-12-14</span><span>要闻</span></div>
+            <h3><a href="https://www.gov.cn/yaowen/liebiao/202612/content_7088673.htm" target="_blank" rel="noopener noreferrer">人民日报评论员：更好统筹发展和安全——论学习贯彻中央经济工作会议精神</a></h3>
+            <p>关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。</p>
+            
+            <div class="tags"><span class="tag">经济治理</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新闻联播" data-tags="经济治理|申论素材">
+          <div class="rank">03</div>
+          <div class="item-body">
+            <div class="meta"><span>新闻联播</span><span>2026-12-14</span><span>央视节目</span></div>
+            <h3><a href="https://tv.cctv.com/2026/12/14/VIDECnhiK08lGRbjyMBZuNRI261214.shtml" target="_blank" rel="noopener noreferrer">李干杰受中共中央委托向党外人士通报中央经济工作会议精神</a></h3>
+            <p>关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。</p>
+            
+            <div class="tags"><span class="tag">经济治理</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="中国政府网" data-tags="经济治理|申论素材">
+          <div class="rank">04</div>
+          <div class="item-body">
+            <div class="meta"><span>中国政府网</span><span>2026-12-14</span><span>要闻</span></div>
+            <h3><a href="https://www.gov.cn/yaowen/liebiao/202612/content_7088659.htm" target="_blank" rel="noopener noreferrer">推动经济转型发展——论学习贯彻中央经济工作会议精神</a></h3>
+            <p>关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。</p>
+            
+            <div class="tags"><span class="tag">经济治理</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="经济治理|申论素材">
+          <div class="rank">05</div>
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/fortune/20261214/d8afc3134b3542a3a0042a45e65cfcda/c.html" target="_blank" rel="noopener noreferrer">中央财办有关负责同志详解2026年中央经济工作会议精神</a></h3>
+            <p>关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。</p>
+            
+            <div class="tags"><span class="tag">经济治理</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="五个中心建设" data-tags="科技强国|经济治理|上海市情|国际关系">
+          <div class="rank">06</div>
+          <div class="item-body">
+            <div class="meta"><span>五个中心建设</span><span>最新</span><span>上海市情</span></div>
+            <h3><a href="https://www.shanghai.gov.cn/nw12344/" target="_blank" rel="noopener noreferrer">上海推进国际经济、金融、贸易、航运、科技创新中心建设</a></h3>
+            <p>聚焦科技自立自强、新质生产力和创新体系建设，可用于高质量发展与现代化产业体系论述。</p>
+            <p class="note">备注：上海市政府要闻动态，需点开核验具体条目。</p>
+            <div class="tags"><span class="tag">科技强国</span><span class="tag">经济治理</span><span class="tag">上海市情</span><span class="tag">国际关系</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="专题" data-tags="党建干部|申论素材">
+          <div class="rank">07</div>
+          <div class="item-body">
+            <div class="meta"><span>专题</span><span>最新</span><span>重点专题</span></div>
+            <h3><a href="https://www.news.cn/politics/" target="_blank" rel="noopener noreferrer">深入学习贯彻习近平党建思想</a></h3>
+            <p>围绕党的建设、干部队伍和基层治理展开，适合行政职业能力与申论政治素养积累。</p>
+            <p class="note">备注：新华社/求是等站点共同设置的重点专题。</p>
+            <div class="tags"><span class="tag">党建干部</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="澎湃新闻" data-tags="经济治理|申论素材">
+          <div class="rank">08</div>
+          <div class="item-body">
+            <div class="meta"><span>澎湃新闻</span><span>2026-12-15</span><span>时事</span></div>
+            <h3><a href="https://m.thepaper.cn/newsDetail_forward_34697428" target="_blank" rel="noopener noreferrer">人民日报评论员：推进百年变局下高水平对外开放——论学习贯彻中央经济工作会议精神</a></h3>
+            <p>关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。</p>
+            
+            <div class="tags"><span class="tag">经济治理</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="国际关系|申论素材">
+          <div class="rank">09</div>
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-12</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/politics/leaders/20261212/f260853c46ce4a4b827537a955c64dc1/c.html" target="_blank" rel="noopener noreferrer">从习近平主席G20时间读懂 全球 发展中的中国担当</a></h3>
+            <p>关注国际形势、中国外交和全球治理，可用于时政常识与国际关系素材。</p>
+            
+            <div class="tags"><span class="tag">国际关系</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="求是" data-tags="申论素材">
+          <div class="rank">10</div>
+          <div class="item-body">
+            <div class="meta"><span>求是</span><span>2026-11-29</span><span>理论要闻</span></div>
+            <h3><a href="https://www.qstheory.cn/20261129/0d1d62b163854c30a83130ce6cb6bb6e/c.html" target="_blank" rel="noopener noreferrer">习近平：使互联网成为思想引领、道德培育、文化传承的重要阵地</a></h3>
+            <p>来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        </div>
+      </section>
+      <section class="section">
+        <div class="section-head"><h2>公考考点速记</h2><span>申论与面试素材</span></div>
+        <ul class="study-list">
+          <li>防汛救灾：人民至上、生命至上，基层党组织战斗堡垒作用，应急管理体系和风险预防。</li>
+          <li>科技强国：高水平科技自立自强，基础研究、人工智能、新质生产力与现代化产业体系。</li>
+          <li>十五五规划：旅游强国、美丽中国、教育、应急等规划文件体现中长期政策连续性。</li>
+          <li>党建干部：正确政绩观、县委书记能力建设、全面从严治党、基层治理现代化。</li>
+          <li>上海市情：五个中心建设、三大先导产业、临港新片区和长三角一体化协同发展。</li>
+          <li>经济治理：物流景气、服务业扩能提质、投资和耐心资本，注意从数据读趋势。</li>
+        </ul>
+      </section>
+      <div class="empty" id="empty">没有匹配的条目。请减少关键词或重置筛选。</div>
+      
+            <section class="source-section" id="src--">
+              <div class="section-head">
+                <h2>新闻联播</h2>
+                <span>16 条</span>
+              </div>
+              <div class="list">
+        <article class="item" data-source="新闻联播" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新闻联播</span><span>2026-12-14</span><span>央视节目</span></div>
+            <h3><a href="https://tv.cctv.com/2026/12/14/VIDE3DKj9qrCr47UJiIuPGd6261214.shtml" target="_blank" rel="noopener noreferrer">《新闻联播》 20261214 21:00</a></h3>
+            <p>来自新闻联播的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新闻联播" data-tags="民生社会|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新闻联播</span><span>2026-12-14</span><span>央视节目</span></div>
+            <h3><a href="https://tv.cctv.com/2026/12/14/VIDEc2zgfb7IoduKOgqww12C261214.shtml" target="_blank" rel="noopener noreferrer">习近平对甘肃白银市会宁县5.8级地震作出重要指示强调 全力做好人员搜救、伤员救治等工作 最大限度减少人员伤亡 确保群众温暖过冬 李强作出批示</a></h3>
+            <p>来自新闻联播的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">民生社会</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新闻联播" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新闻联播</span><span>2026-12-14</span><span>央视节目</span></div>
+            <h3><a href="https://tv.cctv.com/2026/12/14/VIDEgeGO7ykHFiyYt6UEnL7N261214.shtml" target="_blank" rel="noopener noreferrer">习近平抵达迈阿密出席二十国集团领导人第二十一次峰会</a></h3>
+            <p>来自新闻联播的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新闻联播" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新闻联播</span><span>2026-12-14</span><span>央视节目</span></div>
+            <h3><a href="https://tv.cctv.com/2026/12/14/VIDEpz4crM1J1Hi0eXEnI84M261214.shtml" target="_blank" rel="noopener noreferrer">习近平会见德国总理</a></h3>
+            <p>来自新闻联播的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新闻联播" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新闻联播</span><span>2026-12-14</span><span>央视节目</span></div>
+            <h3><a href="https://tv.cctv.com/2026/12/14/VIDE0rbt7G15VsHKWcpn7Pvb261214.shtml" target="_blank" rel="noopener noreferrer">习近平会见欧洲理事会主席、欧盟委员会主席</a></h3>
+            <p>来自新闻联播的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新闻联播" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新闻联播</span><span>2026-12-14</span><span>央视节目</span></div>
+            <h3><a href="https://tv.cctv.com/2026/12/14/VIDEnuBgMbb0kAFSoWo99b8B261214.shtml" target="_blank" rel="noopener noreferrer">习近平致电祝贺巴罗当选连任冈比亚总统</a></h3>
+            <p>来自新闻联播的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新闻联播" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新闻联播</span><span>2026-12-14</span><span>央视节目</span></div>
+            <h3><a href="https://tv.cctv.com/2026/12/14/VIDEoIC1Zkc9OEYCC6Ys3kLI261214.shtml" target="_blank" rel="noopener noreferrer">习近平同塞浦路斯总统就中塞建交55周年互致贺电</a></h3>
+            <p>来自新闻联播的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新闻联播" data-tags="防汛救灾|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新闻联播</span><span>2026-12-14</span><span>央视节目</span></div>
+            <h3><a href="https://tv.cctv.com/2026/12/14/VIDE6FdYFIQaJagaDln35TSm261214.shtml" target="_blank" rel="noopener noreferrer">刘国中赶赴甘肃、宁夏指导抗震救灾工作</a></h3>
+            <p>关注极端天气、防灾减灾和应急治理，适合积累“人民至上、生命至上”和基层动员素材。</p>
+            
+            <div class="tags"><span class="tag">防汛救灾</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新闻联播" data-tags="防汛救灾|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新闻联播</span><span>2026-12-14</span><span>央视节目</span></div>
+            <h3><a href="https://tv.cctv.com/2026/12/14/VIDE2rRAy5i5Duv9Ti2rPmgC261214.shtml" target="_blank" rel="noopener noreferrer">会宁5.8级地震抢险救援工作加紧进行</a></h3>
+            <p>关注极端天气、防灾减灾和应急治理，适合积累“人民至上、生命至上”和基层动员素材。</p>
+            
+            <div class="tags"><span class="tag">防汛救灾</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新闻联播" data-tags="防汛救灾|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新闻联播</span><span>2026-12-14</span><span>央视节目</span></div>
+            <h3><a href="https://tv.cctv.com/2026/12/14/VIDEOidz8jnQXsz5c4BgzfCZ261214.shtml" target="_blank" rel="noopener noreferrer">中央组织部从代中央管理党费中划拨7000万元 用于支持甘肃、宁夏2省区抗震救灾工作</a></h3>
+            <p>关注极端天气、防灾减灾和应急治理，适合积累“人民至上、生命至上”和基层动员素材。</p>
+            
+            <div class="tags"><span class="tag">防汛救灾</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新闻联播" data-tags="经济治理|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新闻联播</span><span>2026-12-14</span><span>央视节目</span></div>
+            <h3><a href="https://tv.cctv.com/2026/12/14/VIDECnhiK08lGRbjyMBZuNRI261214.shtml" target="_blank" rel="noopener noreferrer">李干杰受中共中央委托向党外人士通报中央经济工作会议精神</a></h3>
+            <p>关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。</p>
+            
+            <div class="tags"><span class="tag">经济治理</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新闻联播" data-tags="经济治理|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新闻联播</span><span>2026-12-14</span><span>央视节目</span></div>
+            <h3><a href="https://tv.cctv.com/2026/12/14/VIDEDgS8GRn6bc2TC0E6j4jK261214.shtml" target="_blank" rel="noopener noreferrer">人民日报评论员文章：推进百年变局下高水平对外开放——论学习贯彻中央经济工作会议精神</a></h3>
+            <p>关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。</p>
+            
+            <div class="tags"><span class="tag">经济治理</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新闻联播" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新闻联播</span><span>2026-12-14</span><span>央视节目</span></div>
+            <h3><a href="https://tv.cctv.com/2026/12/14/VIDEVdwOTsuDzkQB1NIhG4jO261214.shtml" target="_blank" rel="noopener noreferrer">共建“一带一路”国家能源合作成果丰硕</a></h3>
+            <p>来自新闻联播的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新闻联播" data-tags="科技强国|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新闻联播</span><span>2026-12-14</span><span>央视节目</span></div>
+            <h3><a href="https://tv.cctv.com/2026/12/14/VIDEaawSSow8Nxez3c8x1hwj261214.shtml" target="_blank" rel="noopener noreferrer">我国加速推进人工智能赋能科学研究</a></h3>
+            <p>聚焦科技自立自强、新质生产力和创新体系建设，可用于高质量发展与现代化产业体系论述。</p>
+            
+            <div class="tags"><span class="tag">科技强国</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新闻联播" data-tags="经济治理|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新闻联播</span><span>2027-01-01</span><span>央视节目</span></div>
+            <h3><a href="https://tv.cctv.com/2026/12/14/VIDEk5CbHPWi3AHgIFurZF1g261214.shtml" target="_blank" rel="noopener noreferrer">2027年1月1日起我国对消费税部分品目征收环节进行调整</a></h3>
+            <p>关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。</p>
+            
+            <div class="tags"><span class="tag">经济治理</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新闻联播" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新闻联播</span><span>2026-12-14</span><span>央视节目</span></div>
+            <h3><a href="https://tv.cctv.com/2026/12/14/VIDExYwuABxnx29LPq8geshr261214.shtml" target="_blank" rel="noopener noreferrer">国内联播快讯</a></h3>
+            <p>来自新闻联播的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        </div>
+            </section>
+            
+            <section class="source-section" id="src--">
+              <div class="section-head">
+                <h2>新华社</h2>
+                <span>50 条</span>
+              </div>
+              <div class="list">
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>最新</span><span>首页要闻</span></div>
+            <h3><a href="http://paper.news.cn/bkdy/lwdf.htm" target="_blank" rel="noopener noreferrer">瞭望东方周刊</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="国际关系|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-12</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/politics/leaders/20261212/f260853c46ce4a4b827537a955c64dc1/c.html" target="_blank" rel="noopener noreferrer">从习近平主席G20时间读懂 全球 发展中的中国担当</a></h3>
+            <p>关注国际形势、中国外交和全球治理，可用于时政常识与国际关系素材。</p>
+            
+            <div class="tags"><span class="tag">国际关系</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-13</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/politics/leaders/20261213/e6dcb6a1ea8d40109b72e4e0d93dbe7e/c.html" target="_blank" rel="noopener noreferrer">“各国共同发展才是真发展”</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-13</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/world/20261213/b645339a62234c3fad61ae9dcf215c1e/c.html" target="_blank" rel="noopener noreferrer">从APEC到G20，中国方案汇聚发展合力</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/politics/leaders/20261214/2ec7ee47b3c549439aa0d37da0ebfee8/c.html" target="_blank" rel="noopener noreferrer">习近平出席二十国集团领导人第二十一次峰会</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-15</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/politics/leaders/20261215/70ed9444eda141a9b4bfdda6ebb39858/c.html" target="_blank" rel="noopener noreferrer">近镜头丨习近平主席抵达会场 出席二十国集团领导人峰会</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/politics/leaders/20261214/72eb4c1f98a84d539c5a6609509630c4/c.html" target="_blank" rel="noopener noreferrer">习近平会见德国总理默茨</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/politics/leaders/20261214/c73fe3f1de1e4e7ab11c312b0d6659e4/c.html" target="_blank" rel="noopener noreferrer">习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-15</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/politics/leaders/20261215/fffea88240a343f191dcceaca4503ff4/c.html" target="_blank" rel="noopener noreferrer">新华图讯丨习近平主席出席二十国集团领导人第二十一次峰会</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/politics/leaders/20261214/bd3aac1a9691458cab1fa43211d6ec49/c.html" target="_blank" rel="noopener noreferrer">感悟领袖风范 领悟中国智慧</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="经济治理|国际关系|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/fortune/20261214/65c7b457bae44617975150ee940964e2/c.html" target="_blank" rel="noopener noreferrer">世界变局中，看见中国经济的确定性力量</a></h3>
+            <p>关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。</p>
+            
+            <div class="tags"><span class="tag">经济治理</span><span class="tag">国际关系</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/tech/20261214/858fb0c8d5aa4c5f93de8ee94a015e25/c.html" target="_blank" rel="noopener noreferrer">我国成功发射卫星互联网低轨31组卫星</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/photo/20261214/652c0e5533614fc5a7666b64c526a696/c.html" target="_blank" rel="noopener noreferrer">2026中国新媒体技术展在杭州开幕</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/politics/20261214/a95be7948e484aa0a885fb94bef52278/c.html" target="_blank" rel="noopener noreferrer">帧藏盛会，回顾第十六届中国航展</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-13</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/photo/20261213/0b238940c85d45638bac8ab6d8422dbd/c.html" target="_blank" rel="noopener noreferrer">昆明：水杉湿地景如画</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-13</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/photo/20261213/2d28caea481d41b78df324da37301ebc/c.html" target="_blank" rel="noopener noreferrer">多地迎降雪天气</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-13</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/photo/20261213/3db5393793cc4889903bed7fbd6cda1f/c.html" target="_blank" rel="noopener noreferrer">第十六届中国航展闭幕</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="生态文明|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-13</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/photo/20261213/71988d9fb7954f2882dcd15422db4bfd/c.html" target="_blank" rel="noopener noreferrer">美丽中国丨雾凇映丹霞 赤壁挂琼枝</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">生态文明</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="党建干部|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/politics/20261214/d23bcb22a6eb47c4b974beb042166ccf/c.html" target="_blank" rel="noopener noreferrer">我国西部地区持之以恒推进全面从严治党观察</a></h3>
+            <p>围绕党的建设、干部队伍和基层治理展开，适合行政职业能力与申论政治素养积累。</p>
+            
+            <div class="tags"><span class="tag">党建干部</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-12</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/photo/20261212/127d280c62d243ba9777773499a280e8/c.html" target="_blank" rel="noopener noreferrer">镜观中国·新华社国内新闻照片一周精选</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/politics/20261214/70aed79194b54e7b9f311ab6b99d5f04/c.html" target="_blank" rel="noopener noreferrer">会宁5.8级地震：顶风冒雪 救援不停</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/politics/20261214/4661f1c5f65544159fff84da211bdb70/c.html" target="_blank" rel="noopener noreferrer">灾区道路全抢通 电力通信基本恢复</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/politics/20261214/a03a6df63e314402ab78461e4a2a671f/c.html" target="_blank" rel="noopener noreferrer">王艾甫与84份阵亡通知书</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/fortune/20261214/300628dd49734c198a93392d3d2cc49f/c.html" target="_blank" rel="noopener noreferrer">漂洋过海20多天，为什么我们吃到的车厘子依然脆甜爆汁？</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/politics/leaders/20261214/0590471b05a544ada5c9aa02f7cecee6/c.html" target="_blank" rel="noopener noreferrer">习近平对甘肃白银市会宁县5.8级地震作出重要指示</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="民生社会|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/politics/leaders/20261214/397355b0e9ab4e5bbca67c538857ba0d/c.html" target="_blank" rel="noopener noreferrer">学习快评丨全力做好搜救救治 妥善安置受灾群众</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">民生社会</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/politics/leaders/20261214/28cbe60c2a6b49db861c767216431c31/c.html" target="_blank" rel="noopener noreferrer">习近平同塞浦路斯总统赫里斯托祖利季斯就中塞建交55周年互致贺电</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="经济治理|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/fortune/20261214/d8afc3134b3542a3a0042a45e65cfcda/c.html" target="_blank" rel="noopener noreferrer">中央财办有关负责同志详解2026年中央经济工作会议精神</a></h3>
+            <p>关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。</p>
+            
+            <div class="tags"><span class="tag">经济治理</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/politics/20261214/731e6635550745bf8bb6cad6836ebbaf/c.html" target="_blank" rel="noopener noreferrer">新华时评丨以改革之力助推转型发展</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>最新</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/zt/xxgcddesjwzqh/index.html" target="_blank" rel="noopener noreferrer">学习贯彻五中全会精神</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="科技强国|乡村振兴|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/politics/20261214/107959e424db465c835698011d63ac8b/c.html" target="_blank" rel="noopener noreferrer">开局之年“三农”探新丨农业新质生产力发展观察</a></h3>
+            <p>聚焦科技自立自强、新质生产力和创新体系建设，可用于高质量发展与现代化产业体系论述。</p>
+            
+            <div class="tags"><span class="tag">科技强国</span><span class="tag">乡村振兴</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="经济治理|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/fortune/20261214/15663eb197a54042a1a9685e96160094/c.html" target="_blank" rel="noopener noreferrer">消费税改革迎重要进展 部分品目征收环节后移</a></h3>
+            <p>关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。</p>
+            
+            <div class="tags"><span class="tag">经济治理</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/fortune/20261214/4c6581f4cac44adb87592665898c5b4e/c.html" target="_blank" rel="noopener noreferrer">11月金融数据出炉，释放哪些信号？</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="民生社会|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/politics/20261214/2ed70bcc30314ae1950b0e699fa7548a/c.html" target="_blank" rel="noopener noreferrer">130多种罕见病用药进医保，将关爱进行到底</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">民生社会</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-15</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/fortune/20261215/ff7b032e19454f94af1057b39603a330/c.html" target="_blank" rel="noopener noreferrer">商务部回应美对量子、半导体领域相关物项实施出口管制</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/sports/20261214/4ebcd44bbb00401caeefe12c71e67900/c.html" target="_blank" rel="noopener noreferrer">“省运会年”观察：走过70年，省运会如何越来越年轻</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/politics/20261214/a77198574e6c47ff9a4ae207bc46ad41/c.html" target="_blank" rel="noopener noreferrer">应对低温雨雪冰冻 多地积极行动</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/politics/20261214/c71ea6c5909b44479c87692a5488dbee/c.html" target="_blank" rel="noopener noreferrer">中东部雨雪冰冻天气将持续</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/politics/20261214/34d56f423d714ca1a796b3b0d1580a71/c.html" target="_blank" rel="noopener noreferrer">交通运输部提升防御 响应 等级至二级</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-15</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/20261215/7e2a91dd7fd941a6a229fc8eb711678d/c.html" target="_blank" rel="noopener noreferrer">大范围雨雪天气进入最强时段 专家提示注意防寒保暖</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/20261214/6c89adbd76f34b75a31c32e752041159/c.html" target="_blank" rel="noopener noreferrer">会宁地震震区全面恢复供电</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/20261214/4dd1bf3ac16e44d4bd1b178dc23fe243/c.html" target="_blank" rel="noopener noreferrer">会宁5.8级地震首日：顶风冒雪 救援不停</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/20261214/782c12a4d6c84cf886b5f826a9407408/c.html" target="_blank" rel="noopener noreferrer">也门胡塞武装对沙特吉达港发出袭击警告</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/20261214/319be5ea2e8e475988efbc6be6ae2c78/c.html" target="_blank" rel="noopener noreferrer">沙特首都利雅得传出爆炸声</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/20261214/b87c802b96df46d2aa0b9bee36cc94b1/c.html" target="_blank" rel="noopener noreferrer">会宁5.8级地震灾区道路全部抢通 电力通信基本恢复</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/20261214/ad1626ed18d4408ca8311744ca81f8ee/c.html" target="_blank" rel="noopener noreferrer">中国宋庆龄基金会向会宁5.8级地震灾区捐赠御寒冬衣和资金</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/20261214/3f5f161cdb50411da66e2a90e63380ae/c.html" target="_blank" rel="noopener noreferrer">保险业积极做好会宁地震理赔保障工作</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/20261214/ea8232cf9dca4bbd9f703f49aa683381/c.html" target="_blank" rel="noopener noreferrer">欧盟以网络攻击为由制裁伊朗3名个人和1个实体</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/20261214/5407949bad804ee4b837e82faeca45e3/c.html" target="_blank" rel="noopener noreferrer">曼城财务违规案上诉开始审理</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="新华社" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>新华社</span><span>2026-12-14</span><span>首页要闻</span></div>
+            <h3><a href="https://www.news.cn/20261214/4962b4e198284d18bee291da39a1df94/c.html" target="_blank" rel="noopener noreferrer">俄国防部宣布将在节日期间停火3次</a></h3>
+            <p>来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        </div>
+            </section>
+            
+            <section class="source-section" id="src--">
+              <div class="section-head">
+                <h2>中国政府网</h2>
+                <span>25 条</span>
+              </div>
+              <div class="list">
+        <article class="item" data-source="中国政府网" data-tags="防汛救灾|民生社会|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>中国政府网</span><span>2026-12-14</span><span>要闻</span></div>
+            <h3><a href="https://www.gov.cn/yaowen/liebiao/202612/content_7088784.htm" target="_blank" rel="noopener noreferrer">刘国中赶赴甘肃、宁夏指导抗震救灾工作时强调 全力开展救援救助和伤员救治 千方百计保障群众安全温暖过冬</a></h3>
+            <p>关注极端天气、防灾减灾和应急治理，适合积累“人民至上、生命至上”和基层动员素材。</p>
+            
+            <div class="tags"><span class="tag">防汛救灾</span><span class="tag">民生社会</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="中国政府网" data-tags="法治治理|民生社会|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>中国政府网</span><span>2026-12-14</span><span>要闻</span></div>
+            <h3><a href="https://www.gov.cn/yaowen/liebiao/202612/content_7088771.htm" target="_blank" rel="noopener noreferrer">刘国中在江苏调研时强调 全力抓好岁末年初安全生产工作 切实保障人民群众生命财产安全</a></h3>
+            <p>体现依法行政、制度建设和风险治理，可用于法治政府与治理现代化相关题目。</p>
+            
+            <div class="tags"><span class="tag">法治治理</span><span class="tag">民生社会</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="中国政府网" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>中国政府网</span><span>2026-12-14</span><span>要闻</span></div>
+            <h3><a href="https://www.gov.cn/yaowen/liebiao/202612/content_7088742.htm" target="_blank" rel="noopener noreferrer">习近平主席特使谌贻琴将出席泰国诗丽吉王太后葬礼</a></h3>
+            <p>来自中国政府网的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="中国政府网" data-tags="国际关系|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>中国政府网</span><span>2026-12-14</span><span>要闻</span></div>
+            <h3><a href="https://www.gov.cn/yaowen/liebiao/202612/content_7088705.htm" target="_blank" rel="noopener noreferrer">以中国之稳 应世界之变</a></h3>
+            <p>关注国际形势、中国外交和全球治理，可用于时政常识与国际关系素材。</p>
+            
+            <div class="tags"><span class="tag">国际关系</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="中国政府网" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>中国政府网</span><span>2026-12-14</span><span>要闻</span></div>
+            <h3><a href="https://www.gov.cn/yaowen/liebiao/202612/content_7088702.htm" target="_blank" rel="noopener noreferrer">在实践中总结经验、把握规律</a></h3>
+            <p>来自中国政府网的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="中国政府网" data-tags="经济治理|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>中国政府网</span><span>2026-12-14</span><span>要闻</span></div>
+            <h3><a href="https://www.gov.cn/yaowen/liebiao/202612/content_7088700.htm" target="_blank" rel="noopener noreferrer">从“机遇清单”看“确定性红利”——中国经济的机遇与贡献</a></h3>
+            <p>关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。</p>
+            
+            <div class="tags"><span class="tag">经济治理</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="中国政府网" data-tags="经济治理|国际关系|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>中国政府网</span><span>2026-12-14</span><span>要闻</span></div>
+            <h3><a href="https://www.gov.cn/yaowen/liebiao/202612/content_7088676.htm" target="_blank" rel="noopener noreferrer">从APEC到G20，全球经济治理的中国答卷</a></h3>
+            <p>关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。</p>
+            
+            <div class="tags"><span class="tag">经济治理</span><span class="tag">国际关系</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="中国政府网" data-tags="经济治理|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>中国政府网</span><span>2026-12-14</span><span>要闻</span></div>
+            <h3><a href="https://www.gov.cn/yaowen/liebiao/202612/content_7088673.htm" target="_blank" rel="noopener noreferrer">人民日报评论员：更好统筹发展和安全——论学习贯彻中央经济工作会议精神</a></h3>
+            <p>关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。</p>
+            
+            <div class="tags"><span class="tag">经济治理</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="中国政府网" data-tags="经济治理|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>中国政府网</span><span>2026-12-14</span><span>要闻</span></div>
+            <h3><a href="https://www.gov.cn/yaowen/liebiao/202612/content_7088659.htm" target="_blank" rel="noopener noreferrer">推动经济转型发展——论学习贯彻中央经济工作会议精神</a></h3>
+            <p>关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。</p>
+            
+            <div class="tags"><span class="tag">经济治理</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="中国政府网" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>中国政府网</span><span>2026-12-14</span><span>要闻</span></div>
+            <h3><a href="https://www.gov.cn/yaowen/liebiao/202612/content_7088651.htm" target="_blank" rel="noopener noreferrer">高翔：增强党内法规制度执行力</a></h3>
+            <p>来自中国政府网的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="中国政府网" data-tags="经济治理|民生社会|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>中国政府网</span><span>2026-12-13</span><span>要闻</span></div>
+            <h3><a href="https://www.gov.cn/yaowen/liebiao/202612/content_7088636.htm" target="_blank" rel="noopener noreferrer">以实干实效扎实推进中国式现代化——中央经济工作会议激励广大干部群众砥砺奋进启新程</a></h3>
+            <p>关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。</p>
+            
+            <div class="tags"><span class="tag">经济治理</span><span class="tag">民生社会</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="中国政府网" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>中国政府网</span><span>2026-12-13</span><span>要闻</span></div>
+            <h3><a href="https://tv.cctv.com/2026/12/13/VIDEhcVWGjMKXT0r38ZVnQkF261213.shtml" target="_blank" rel="noopener noreferrer">习近平离京赴迈阿密出席二十国集团领导人第二十一次峰会</a></h3>
+            <p>来自中国政府网的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="中国政府网" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>中国政府网</span><span>2026-12-13</span><span>要闻</span></div>
+            <h3><a href="https://tv.cctv.com/2026/12/13/VIDEs2KzOUWd3r0w6hfHGWcg261213.shtml" target="_blank" rel="noopener noreferrer">中共中央、国务院在南京举行2026年南京大屠杀死难者国家公祭仪式</a></h3>
+            <p>来自中国政府网的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="中国政府网" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>中国政府网</span><span>2026-12-13</span><span>要闻</span></div>
+            <h3><a href="https://www.gov.cn/yaowen/liebiao/202612/content_7088626.htm" target="_blank" rel="noopener noreferrer">中共中央、国务院在南京举行2026年南京大屠杀死难者国家公祭仪式 刘国中出席并讲话</a></h3>
+            <p>来自中国政府网的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="中国政府网" data-tags="经济治理|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>中国政府网</span><span>2026-12-13</span><span>要闻</span></div>
+            <h3><a href="https://www.gov.cn/yaowen/liebiao/202612/content_7088617.htm" target="_blank" rel="noopener noreferrer">人民日报评论员：着力推动经济转型发展——论学习贯彻中央经济工作会议精神</a></h3>
+            <p>关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。</p>
+            
+            <div class="tags"><span class="tag">经济治理</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="中国政府网" data-tags="经济治理|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>中国政府网</span><span>2026-12-13</span><span>要闻</span></div>
+            <h3><a href="https://www.gov.cn/yaowen/liebiao/202612/content_7088612.htm" target="_blank" rel="noopener noreferrer">把握主动锐意进取做好明年经济工作——中央经济工作会议激励社会各界实干笃行谱新篇</a></h3>
+            <p>关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。</p>
+            
+            <div class="tags"><span class="tag">经济治理</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="中国政府网" data-tags="经济治理|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>中国政府网</span><span>2026-12-12</span><span>要闻</span></div>
+            <h3><a href="https://www.gov.cn/yaowen/liebiao/202612/content_7088606.htm" target="_blank" rel="noopener noreferrer">新华社评论员：把内需潜力变为发展势能——论学习贯彻中央经济工作会议精神</a></h3>
+            <p>关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。</p>
+            
+            <div class="tags"><span class="tag">经济治理</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="中国政府网" data-tags="经济治理|国际关系|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>中国政府网</span><span>2026-12-12</span><span>要闻</span></div>
+            <h3><a href="https://www.gov.cn/yaowen/liebiao/202612/content_7088595.htm" target="_blank" rel="noopener noreferrer">积聚动能 共享机遇——国际人士瞩目中央经济工作会议为世界发展注入稳定性</a></h3>
+            <p>关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。</p>
+            
+            <div class="tags"><span class="tag">经济治理</span><span class="tag">国际关系</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="中国政府网" data-tags="法治治理|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>中国政府网</span><span>2026-11-30</span><span>最新政策</span></div>
+            <h3><a href="https://www.gov.cn/zhengce/content/202611/content_7087643.htm" target="_blank" rel="noopener noreferrer">跨境赌博防治条例</a></h3>
+            <p>体现依法行政、制度建设和风险治理，可用于法治政府与治理现代化相关题目。</p>
+            
+            <div class="tags"><span class="tag">法治治理</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="中国政府网" data-tags="法治治理|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>中国政府网</span><span>2026-11-15</span><span>最新政策</span></div>
+            <h3><a href="https://www.gov.cn/zhengce/202611/content_7086080.htm" target="_blank" rel="noopener noreferrer">中共中央印发《中国共产党地方委员会工作条例》</a></h3>
+            <p>体现依法行政、制度建设和风险治理，可用于法治政府与治理现代化相关题目。</p>
+            
+            <div class="tags"><span class="tag">法治治理</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="中国政府网" data-tags="法治治理|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>中国政府网</span><span>2026-11-10</span><span>最新政策</span></div>
+            <h3><a href="https://www.gov.cn/zhengce/content/202611/content_7085661.htm" target="_blank" rel="noopener noreferrer">基金会管理条例</a></h3>
+            <p>体现依法行政、制度建设和风险治理，可用于法治政府与治理现代化相关题目。</p>
+            
+            <div class="tags"><span class="tag">法治治理</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="中国政府网" data-tags="法治治理|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>中国政府网</span><span>2026-11-09</span><span>最新政策</span></div>
+            <h3><a href="https://www.gov.cn/zhengce/content/202611/content_7085591.htm" target="_blank" rel="noopener noreferrer">中医药传统知识保护条例</a></h3>
+            <p>体现依法行政、制度建设和风险治理，可用于法治政府与治理现代化相关题目。</p>
+            
+            <div class="tags"><span class="tag">法治治理</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="中国政府网" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>中国政府网</span><span>2026-11-07</span><span>最新政策</span></div>
+            <h3><a href="https://www.gov.cn/zhengce/202611/content_7085529.htm" target="_blank" rel="noopener noreferrer">中共中央发出通知 部署党的二十一大代表选举工作</a></h3>
+            <p>来自中国政府网的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="中国政府网" data-tags="法治治理|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>中国政府网</span><span>2026-10-26</span><span>最新政策</span></div>
+            <h3><a href="https://www.gov.cn/zhengce/content/202610/content_7084279.htm" target="_blank" rel="noopener noreferrer">事业单位登记管理条例</a></h3>
+            <p>体现依法行政、制度建设和风险治理，可用于法治政府与治理现代化相关题目。</p>
+            
+            <div class="tags"><span class="tag">法治治理</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="中国政府网" data-tags="法治治理|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>中国政府网</span><span>2026-11-06</span><span>最新政策</span></div>
+            <h3><a href="https://www.gov.cn/zhengce/202611/content_7085350.htm" target="_blank" rel="noopener noreferrer">国家统计局职能配置、内设机构和人员编制规定</a></h3>
+            <p>体现依法行政、制度建设和风险治理，可用于法治政府与治理现代化相关题目。</p>
+            
+            <div class="tags"><span class="tag">法治治理</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        </div>
+            </section>
+            
+            <section class="source-section" id="src--">
+              <div class="section-head">
+                <h2>求是</h2>
+                <span>18 条</span>
+              </div>
+              <div class="list">
+        <article class="item" data-source="求是" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>求是</span><span>最新</span><span>理论要闻</span></div>
+            <h3><a href="https://www.qstheory.cn/v9zhuanqu/zhuanqu/qsxlyj/index.htm" target="_blank" rel="noopener noreferrer">体系化学理化研究阐释</a></h3>
+            <p>来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="求是" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>求是</span><span>2026-12-14</span><span>理论要闻</span></div>
+            <h3><a href="https://www.qstheory.cn/20261214/f381b10e953f4719993d543bb38f0e3f/c.html" target="_blank" rel="noopener noreferrer">特朗普连发两帖欢迎</a></h3>
+            <p>来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="求是" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>求是</span><span>2026-11-29</span><span>理论要闻</span></div>
+            <h3><a href="https://www.qstheory.cn/20261129/0d1d62b163854c30a83130ce6cb6bb6e/c.html" target="_blank" rel="noopener noreferrer">习近平：使互联网成为思想引领、道德培育、文化传承的重要阵地</a></h3>
+            <p>来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="求是" data-tags="生态文明|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>求是</span><span>2026-11-29</span><span>理论要闻</span></div>
+            <h3><a href="https://www.qstheory.cn/20261129/d5270e0950184b6a9f5d165a69e3c948/c.html" target="_blank" rel="noopener noreferrer">以网络生态治理更好服务国家造福人民</a></h3>
+            <p>来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">生态文明</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="求是" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>求是</span><span>2026-12-14</span><span>理论要闻</span></div>
+            <h3><a href="https://www.qstheory.cn/20261214/96e7d221f2ed44c9b3f7a2ee66e3fc2c/c.html" target="_blank" rel="noopener noreferrer">新华社快讯：习近平会见德国总理默茨</a></h3>
+            <p>来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="求是" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>求是</span><span>2026-12-14</span><span>理论要闻</span></div>
+            <h3><a href="https://www.qstheory.cn/20261214/efb33fc35b4d4e50807c28fa8aeb0f71/c.html" target="_blank" rel="noopener noreferrer">新华社快讯：习近平会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩</a></h3>
+            <p>来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="求是" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>求是</span><span>2026-11-29</span><span>理论要闻</span></div>
+            <h3><a href="https://www.qstheory.cn/20261129/5e76cf702d594673acfe3a73e0c563d4/c.html" target="_blank" rel="noopener noreferrer">关注统一大市场建设 | 综合施策破解同质化竞争难题</a></h3>
+            <p>来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="求是" data-tags="国际关系|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>求是</span><span>2026-11-29</span><span>理论要闻</span></div>
+            <h3><a href="https://www.qstheory.cn/20261129/caf1b41880204a22abc938f1978ddd10/c.html" target="_blank" rel="noopener noreferrer">处于十字路口的全球气候治理</a></h3>
+            <p>关注国际形势、中国外交和全球治理，可用于时政常识与国际关系素材。</p>
+            
+            <div class="tags"><span class="tag">国际关系</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="求是" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>求是</span><span>最新</span><span>理论要闻</span></div>
+            <h3><a href="https://www.qstheory.cn/qsh/dfdk/scdj/df/index.htm" target="_blank" rel="noopener noreferrer">四川党的建设 |</a></h3>
+            <p>来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="求是" data-tags="党建干部|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>求是</span><span>2026-12-07</span><span>理论要闻</span></div>
+            <h3><a href="https://www.qstheory.cn/20261207/75fa4b2d1ee84e5aa8d6e73af0c2e9ed/c.html" target="_blank" rel="noopener noreferrer">让流动党员“天涯若比邻”</a></h3>
+            <p>围绕党的建设、干部队伍和基层治理展开，适合行政职业能力与申论政治素养积累。</p>
+            
+            <div class="tags"><span class="tag">党建干部</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="求是" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>求是</span><span>2026-12-14</span><span>理论要闻</span></div>
+            <h3><a href="https://www.qstheory.cn/20261214/08a3ed9c3ad04390a7b87e602d817013/c.html" target="_blank" rel="noopener noreferrer">增强党内法规制度执行力</a></h3>
+            <p>来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="求是" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>求是</span><span>2026-11-29</span><span>理论要闻</span></div>
+            <h3><a href="https://www.qstheory.cn/20261129/40ebc918da594519982aab1bec112020/c.html" target="_blank" rel="noopener noreferrer">巨力：打好全国统一大市场建设攻坚战</a></h3>
+            <p>来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="求是" data-tags="民生社会|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>求是</span><span>2026-11-29</span><span>理论要闻</span></div>
+            <h3><a href="https://www.qstheory.cn/20261129/0fd37b53b7014ad7a1b658ebc8bcb2df/c.html" target="_blank" rel="noopener noreferrer">文化中国 | 推动新大众文艺健康发展</a></h3>
+            <p>来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">民生社会</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="求是" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>求是</span><span>2026-11-29</span><span>理论要闻</span></div>
+            <h3><a href="https://www.qstheory.cn/20261129/87e83e4a7c1a4e0faac0405130a4adea/c.html" target="_blank" rel="noopener noreferrer">学习问答 | 如何理解坚持用严明的纪律管全党治全党</a></h3>
+            <p>来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="求是" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>求是</span><span>2026-12-14</span><span>理论要闻</span></div>
+            <h3><a href="https://www.qstheory.cn/20261214/992e94dbe1fd4f60b84fee1573289444/c.html" target="_blank" rel="noopener noreferrer">珍爱和平 砥砺奋进——全国各地举行南京大屠杀死难者国家公祭日悼念活动</a></h3>
+            <p>来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="求是" data-tags="乡村振兴|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>求是</span><span>2026-12-14</span><span>理论要闻</span></div>
+            <h3><a href="https://www.qstheory.cn/20261214/eac818c2c24a4bfe92e921bcbb69743f/c.html" target="_blank" rel="noopener noreferrer">农业农村部部署行动应对超强厄尔尼诺</a></h3>
+            <p>来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">乡村振兴</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="求是" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>求是</span><span>2026-12-14</span><span>理论要闻</span></div>
+            <h3><a href="https://www.qstheory.cn/20261214/b70172e69794431f978d794ed90c2860/c.html" target="_blank" rel="noopener noreferrer">中国侨联海外华文媒体采访活动走进广西</a></h3>
+            <p>来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="求是" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>求是</span><span>2026-12-14</span><span>理论要闻</span></div>
+            <h3><a href="https://www.qstheory.cn/20261214/f3028784efea481faaa6a9a524c027da/c.html" target="_blank" rel="noopener noreferrer">黄河进入本年度封河关键期</a></h3>
+            <p>来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        </div>
+            </section>
+            
+            <section class="source-section" id="src--">
+              <div class="section-head">
+                <h2>半月谈</h2>
+                <span>34 条</span>
+              </div>
+              <div class="list">
+        <article class="item" data-source="半月谈" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/diaoyanjidixunli/index.html" target="_blank" rel="noopener noreferrer">调研基地巡礼</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/sheqingminyidiaocha/index.html" target="_blank" rel="noopener noreferrer">社情民意调查</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/gongchengjieshao/index.html" target="_blank" rel="noopener noreferrer">走近民族品牌</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/shendujujiao/index.html" target="_blank" rel="noopener noreferrer">新时代新气象新篇章</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/gaigekaifang/index.html" target="_blank" rel="noopener noreferrer">改革开放40年</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/quanguolianghui/index.html" target="_blank" rel="noopener noreferrer">2019全国两会</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/qishizhounian/index.html" target="_blank" rel="noopener noreferrer">新中国成立70周年</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/bwcxljsm/index.html" target="_blank" rel="noopener noreferrer">不忘初心牢记使命</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/quzhou/index.html" target="_blank" rel="noopener noreferrer">学习站·时政学习</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/zhegnzhouerqi/index.html" target="_blank" rel="noopener noreferrer">学习站·郑州二七</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/zhuzhou/index.html" target="_blank" rel="noopener noreferrer">学习站·株洲</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/longwan/index.html" target="_blank" rel="noopener noreferrer">学习站·温州龙湾</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/lucheng/index.html" target="_blank" rel="noopener noreferrer">学习站·温州鹿城</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/xxz-bj/index.html" target="_blank" rel="noopener noreferrer">学习站·北京</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/xxz-zj/index.html" target="_blank" rel="noopener noreferrer">学习站·浙江</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/xxz-sd/index.html" target="_blank" rel="noopener noreferrer">学习站·山东</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/xxz-sc/index.html" target="_blank" rel="noopener noreferrer">学习站·四川</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/xxz-fj/index.html" target="_blank" rel="noopener noreferrer">学习站·福建</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/xxz-gd/index.html" target="_blank" rel="noopener noreferrer">学习站·广东</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/xxz-sx/index.html" target="_blank" rel="noopener noreferrer">学习站·陕西</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/xxz-cq/index.html" target="_blank" rel="noopener noreferrer">学习站·重庆</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/xxz-gz/index.html" target="_blank" rel="noopener noreferrer">学习站·贵州</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/xxz-xj/index.html" target="_blank" rel="noopener noreferrer">学习站·新疆</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/xxz-nmg/index.html" target="_blank" rel="noopener noreferrer">学习站·内蒙古</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/xxz-ln/index.html" target="_blank" rel="noopener noreferrer">学习站·辽宁</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/xxz-hb/index.html" target="_blank" rel="noopener noreferrer">学习站·河北</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/xxz-ah/index.html" target="_blank" rel="noopener noreferrer">学习站·安徽</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="上海市情|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/lsqsjsjsys/index.html" target="_blank" rel="noopener noreferrer">绿水青山就是金山银山</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">上海市情</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/xinzhengcheng/index.html" target="_blank" rel="noopener noreferrer">奋进新征程 建功新时代</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="经济治理|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/shuzihua/index.html" target="_blank" rel="noopener noreferrer">聚焦生活服务业数字化</a></h3>
+            <p>关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。</p>
+            
+            <div class="tags"><span class="tag">经济治理</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/fanxianggushi/index.html" target="_blank" rel="noopener noreferrer">举起手机改变家乡</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="民生社会|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/jiankangzhongguo/index.html" target="_blank" rel="noopener noreferrer">健康中国·大家谈</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">民生社会</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="乡村振兴|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/zlxczx/index.html" target="_blank" rel="noopener noreferrer">短视频直播助力数字乡村</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">乡村振兴</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="半月谈" data-tags="申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>半月谈</span><span>2026-12-15</span><span>时政与基层</span></div>
+            <h3><a href="http://www.banyuetan.org/byt/xyesd/index.html" target="_blank" rel="noopener noreferrer">奋进强国路 阔步新征程</a></h3>
+            <p>来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。</p>
+            
+            <div class="tags"><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        </div>
+            </section>
+            
+            <section class="source-section" id="src--">
+              <div class="section-head">
+                <h2>五个中心建设</h2>
+                <span>1 条</span>
+              </div>
+              <div class="list">
+        <article class="item" data-source="五个中心建设" data-tags="科技强国|经济治理|上海市情|国际关系">
+          
+          <div class="item-body">
+            <div class="meta"><span>五个中心建设</span><span>最新</span><span>上海市情</span></div>
+            <h3><a href="https://www.shanghai.gov.cn/nw12344/" target="_blank" rel="noopener noreferrer">上海推进国际经济、金融、贸易、航运、科技创新中心建设</a></h3>
+            <p>聚焦科技自立自强、新质生产力和创新体系建设，可用于高质量发展与现代化产业体系论述。</p>
+            <p class="note">备注：上海市政府要闻动态，需点开核验具体条目。</p>
+            <div class="tags"><span class="tag">科技强国</span><span class="tag">经济治理</span><span class="tag">上海市情</span><span class="tag">国际关系</span></div>
+          </div>
+        </article>
+        </div>
+            </section>
+            
+            <section class="source-section" id="src--">
+              <div class="section-head">
+                <h2>长三角一体化</h2>
+                <span>1 条</span>
+              </div>
+              <div class="list">
+        <article class="item" data-source="长三角一体化" data-tags="长三角一体化|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>长三角一体化</span><span>2026-12-15</span><span>最新动态</span></div>
+            <h3><a href="https://www.shio.gov.cn/nw-sh/iic.html" target="_blank" rel="noopener noreferrer">长三角一体化检索受限：HTTPError</a></h3>
+            <p>聚焦上海市情、五个中心建设和长三角一体化，可纳入上海公考地方治理案例库。</p>
+            <p class="note">备注：来源页面本次请求失败，保留入口便于手动复核。</p>
+            <div class="tags"><span class="tag">长三角一体化</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        </div>
+            </section>
+            
+            <section class="source-section" id="src--">
+              <div class="section-head">
+                <h2>南方周末</h2>
+                <span>1 条</span>
+              </div>
+              <div class="list">
+        <article class="item" data-source="南方周末" data-tags="经济治理|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>南方周末</span><span>2026-12-15</span><span>首页推荐</span></div>
+            <h3><a href="https://www.infzm.com/contents/328757?source=133" target="_blank" rel="noopener noreferrer">南方周末经济新闻部招聘记者</a></h3>
+            <p>关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。</p>
+            
+            <div class="tags"><span class="tag">经济治理</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        </div>
+            </section>
+            
+            <section class="source-section" id="src--">
+              <div class="section-head">
+                <h2>澎湃新闻</h2>
+                <span>3 条</span>
+              </div>
+              <div class="list">
+        <article class="item" data-source="澎湃新闻" data-tags="上海市情|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>澎湃新闻</span><span>2026-12-15</span><span>时事</span></div>
+            <h3><a href="https://m.thepaper.cn/newsDetail_forward_34695177" target="_blank" rel="noopener noreferrer">上海卫健委发文加强门诊医师出诊管理，明确主任医师、副主任医师出诊次数</a></h3>
+            <p>聚焦上海市情、五个中心建设和长三角一体化，可纳入上海公考地方治理案例库。</p>
+            
+            <div class="tags"><span class="tag">上海市情</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="澎湃新闻" data-tags="经济治理|上海市情|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>澎湃新闻</span><span>2026-12-15</span><span>时事</span></div>
+            <h3><a href="https://m.thepaper.cn/newsDetail_forward_34698015" target="_blank" rel="noopener noreferrer">上海市政府召开经济形势专家座谈会，听取对做好明年上海经济工作的意见建议</a></h3>
+            <p>聚焦上海市情、五个中心建设和长三角一体化，可纳入上海公考地方治理案例库。</p>
+            
+            <div class="tags"><span class="tag">经济治理</span><span class="tag">上海市情</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="澎湃新闻" data-tags="经济治理|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>澎湃新闻</span><span>2026-12-15</span><span>时事</span></div>
+            <h3><a href="https://m.thepaper.cn/newsDetail_forward_34697428" target="_blank" rel="noopener noreferrer">人民日报评论员：推进百年变局下高水平对外开放——论学习贯彻中央经济工作会议精神</a></h3>
+            <p>关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。</p>
+            
+            <div class="tags"><span class="tag">经济治理</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        </div>
+            </section>
+            
+            <section class="source-section" id="src--">
+              <div class="section-head">
+                <h2>专题</h2>
+                <span>2 条</span>
+              </div>
+              <div class="list">
+        <article class="item" data-source="专题" data-tags="党建干部|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>专题</span><span>最新</span><span>重点专题</span></div>
+            <h3><a href="https://www.news.cn/politics/" target="_blank" rel="noopener noreferrer">深入学习贯彻习近平党建思想</a></h3>
+            <p>围绕党的建设、干部队伍和基层治理展开，适合行政职业能力与申论政治素养积累。</p>
+            <p class="note">备注：新华社/求是等站点共同设置的重点专题。</p>
+            <div class="tags"><span class="tag">党建干部</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        
+
+        <article class="item" data-source="专题" data-tags="党建干部|申论素材">
+          
+          <div class="item-body">
+            <div class="meta"><span>专题</span><span>最新</span><span>重点专题</span></div>
+            <h3><a href="https://www.news.cn/" target="_blank" rel="noopener noreferrer">树立和践行正确政绩观</a></h3>
+            <p>围绕党的建设、干部队伍和基层治理展开，适合行政职业能力与申论政治素养积累。</p>
+            <p class="note">备注：适合公考申论长期积累。</p>
+            <div class="tags"><span class="tag">党建干部</span><span class="tag">申论素材</span></div>
+          </div>
+        </article>
+        </div>
+            </section>
+            
+    </div>
+  </main>
+  <script type="application/json" id="brief-data">[{&quot;source&quot;: &quot;新闻联播&quot;, &quot;category&quot;: &quot;央视节目&quot;, &quot;title&quot;: &quot;《新闻联播》 20261214 21:00&quot;, &quot;url&quot;: &quot;https://tv.cctv.com/2026/12/14/VIDE3DKj9qrCr47UJiIuPGd6261214.shtml&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新闻联播的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新闻联播&quot;, &quot;category&quot;: &quot;央视节目&quot;, &quot;title&quot;: &quot;习近平对甘肃白银市会宁县5.8级地震作出重要指示强调 全力做好人员搜救、伤员救治等工作 最大限度减少人员伤亡 确保群众温暖过冬 李强作出批示&quot;, &quot;url&quot;: &quot;https://tv.cctv.com/2026/12/14/VIDEc2zgfb7IoduKOgqww12C261214.shtml&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新闻联播的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;民生社会&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新闻联播&quot;, &quot;category&quot;: &quot;央视节目&quot;, &quot;title&quot;: &quot;习近平抵达迈阿密出席二十国集团领导人第二十一次峰会&quot;, &quot;url&quot;: &quot;https://tv.cctv.com/2026/12/14/VIDEgeGO7ykHFiyYt6UEnL7N261214.shtml&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新闻联播的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新闻联播&quot;, &quot;category&quot;: &quot;央视节目&quot;, &quot;title&quot;: &quot;习近平会见德国总理&quot;, &quot;url&quot;: &quot;https://tv.cctv.com/2026/12/14/VIDEpz4crM1J1Hi0eXEnI84M261214.shtml&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新闻联播的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新闻联播&quot;, &quot;category&quot;: &quot;央视节目&quot;, &quot;title&quot;: &quot;习近平会见欧洲理事会主席、欧盟委员会主席&quot;, &quot;url&quot;: &quot;https://tv.cctv.com/2026/12/14/VIDE0rbt7G15VsHKWcpn7Pvb261214.shtml&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新闻联播的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新闻联播&quot;, &quot;category&quot;: &quot;央视节目&quot;, &quot;title&quot;: &quot;习近平致电祝贺巴罗当选连任冈比亚总统&quot;, &quot;url&quot;: &quot;https://tv.cctv.com/2026/12/14/VIDEnuBgMbb0kAFSoWo99b8B261214.shtml&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新闻联播的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新闻联播&quot;, &quot;category&quot;: &quot;央视节目&quot;, &quot;title&quot;: &quot;习近平同塞浦路斯总统就中塞建交55周年互致贺电&quot;, &quot;url&quot;: &quot;https://tv.cctv.com/2026/12/14/VIDEoIC1Zkc9OEYCC6Ys3kLI261214.shtml&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新闻联播的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新闻联播&quot;, &quot;category&quot;: &quot;央视节目&quot;, &quot;title&quot;: &quot;刘国中赶赴甘肃、宁夏指导抗震救灾工作&quot;, &quot;url&quot;: &quot;https://tv.cctv.com/2026/12/14/VIDE6FdYFIQaJagaDln35TSm261214.shtml&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;关注极端天气、防灾减灾和应急治理，适合积累“人民至上、生命至上”和基层动员素材。&quot;, &quot;tags&quot;: [&quot;防汛救灾&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新闻联播&quot;, &quot;category&quot;: &quot;央视节目&quot;, &quot;title&quot;: &quot;会宁5.8级地震抢险救援工作加紧进行&quot;, &quot;url&quot;: &quot;https://tv.cctv.com/2026/12/14/VIDE2rRAy5i5Duv9Ti2rPmgC261214.shtml&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;关注极端天气、防灾减灾和应急治理，适合积累“人民至上、生命至上”和基层动员素材。&quot;, &quot;tags&quot;: [&quot;防汛救灾&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新闻联播&quot;, &quot;category&quot;: &quot;央视节目&quot;, &quot;title&quot;: &quot;中央组织部从代中央管理党费中划拨7000万元 用于支持甘肃、宁夏2省区抗震救灾工作&quot;, &quot;url&quot;: &quot;https://tv.cctv.com/2026/12/14/VIDEOidz8jnQXsz5c4BgzfCZ261214.shtml&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;关注极端天气、防灾减灾和应急治理，适合积累“人民至上、生命至上”和基层动员素材。&quot;, &quot;tags&quot;: [&quot;防汛救灾&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新闻联播&quot;, &quot;category&quot;: &quot;央视节目&quot;, &quot;title&quot;: &quot;李干杰受中共中央委托向党外人士通报中央经济工作会议精神&quot;, &quot;url&quot;: &quot;https://tv.cctv.com/2026/12/14/VIDECnhiK08lGRbjyMBZuNRI261214.shtml&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。&quot;, &quot;tags&quot;: [&quot;经济治理&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新闻联播&quot;, &quot;category&quot;: &quot;央视节目&quot;, &quot;title&quot;: &quot;人民日报评论员文章：推进百年变局下高水平对外开放——论学习贯彻中央经济工作会议精神&quot;, &quot;url&quot;: &quot;https://tv.cctv.com/2026/12/14/VIDEDgS8GRn6bc2TC0E6j4jK261214.shtml&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。&quot;, &quot;tags&quot;: [&quot;经济治理&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新闻联播&quot;, &quot;category&quot;: &quot;央视节目&quot;, &quot;title&quot;: &quot;共建“一带一路”国家能源合作成果丰硕&quot;, &quot;url&quot;: &quot;https://tv.cctv.com/2026/12/14/VIDEVdwOTsuDzkQB1NIhG4jO261214.shtml&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新闻联播的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新闻联播&quot;, &quot;category&quot;: &quot;央视节目&quot;, &quot;title&quot;: &quot;我国加速推进人工智能赋能科学研究&quot;, &quot;url&quot;: &quot;https://tv.cctv.com/2026/12/14/VIDEaawSSow8Nxez3c8x1hwj261214.shtml&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;聚焦科技自立自强、新质生产力和创新体系建设，可用于高质量发展与现代化产业体系论述。&quot;, &quot;tags&quot;: [&quot;科技强国&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新闻联播&quot;, &quot;category&quot;: &quot;央视节目&quot;, &quot;title&quot;: &quot;2027年1月1日起我国对消费税部分品目征收环节进行调整&quot;, &quot;url&quot;: &quot;https://tv.cctv.com/2026/12/14/VIDEk5CbHPWi3AHgIFurZF1g261214.shtml&quot;, &quot;date&quot;: &quot;2027-01-01&quot;, &quot;summary&quot;: &quot;关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。&quot;, &quot;tags&quot;: [&quot;经济治理&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新闻联播&quot;, &quot;category&quot;: &quot;央视节目&quot;, &quot;title&quot;: &quot;国内联播快讯&quot;, &quot;url&quot;: &quot;https://tv.cctv.com/2026/12/14/VIDExYwuABxnx29LPq8geshr261214.shtml&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新闻联播的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;瞭望东方周刊&quot;, &quot;url&quot;: &quot;http://paper.news.cn/bkdy/lwdf.htm&quot;, &quot;date&quot;: &quot;最新&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;从习近平主席G20时间读懂 全球 发展中的中国担当&quot;, &quot;url&quot;: &quot;https://www.news.cn/politics/leaders/20261212/f260853c46ce4a4b827537a955c64dc1/c.html&quot;, &quot;date&quot;: &quot;2026-12-12&quot;, &quot;summary&quot;: &quot;关注国际形势、中国外交和全球治理，可用于时政常识与国际关系素材。&quot;, &quot;tags&quot;: [&quot;国际关系&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;“各国共同发展才是真发展”&quot;, &quot;url&quot;: &quot;https://www.news.cn/politics/leaders/20261213/e6dcb6a1ea8d40109b72e4e0d93dbe7e/c.html&quot;, &quot;date&quot;: &quot;2026-12-13&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;从APEC到G20，中国方案汇聚发展合力&quot;, &quot;url&quot;: &quot;https://www.news.cn/world/20261213/b645339a62234c3fad61ae9dcf215c1e/c.html&quot;, &quot;date&quot;: &quot;2026-12-13&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;习近平出席二十国集团领导人第二十一次峰会&quot;, &quot;url&quot;: &quot;https://www.news.cn/politics/leaders/20261214/2ec7ee47b3c549439aa0d37da0ebfee8/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;近镜头丨习近平主席抵达会场 出席二十国集团领导人峰会&quot;, &quot;url&quot;: &quot;https://www.news.cn/politics/leaders/20261215/70ed9444eda141a9b4bfdda6ebb39858/c.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;习近平会见德国总理默茨&quot;, &quot;url&quot;: &quot;https://www.news.cn/politics/leaders/20261214/72eb4c1f98a84d539c5a6609509630c4/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;习近平会见欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩&quot;, &quot;url&quot;: &quot;https://www.news.cn/politics/leaders/20261214/c73fe3f1de1e4e7ab11c312b0d6659e4/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;新华图讯丨习近平主席出席二十国集团领导人第二十一次峰会&quot;, &quot;url&quot;: &quot;https://www.news.cn/politics/leaders/20261215/fffea88240a343f191dcceaca4503ff4/c.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;感悟领袖风范 领悟中国智慧&quot;, &quot;url&quot;: &quot;https://www.news.cn/politics/leaders/20261214/bd3aac1a9691458cab1fa43211d6ec49/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;世界变局中，看见中国经济的确定性力量&quot;, &quot;url&quot;: &quot;https://www.news.cn/fortune/20261214/65c7b457bae44617975150ee940964e2/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。&quot;, &quot;tags&quot;: [&quot;经济治理&quot;, &quot;国际关系&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;我国成功发射卫星互联网低轨31组卫星&quot;, &quot;url&quot;: &quot;https://www.news.cn/tech/20261214/858fb0c8d5aa4c5f93de8ee94a015e25/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;2026中国新媒体技术展在杭州开幕&quot;, &quot;url&quot;: &quot;https://www.news.cn/photo/20261214/652c0e5533614fc5a7666b64c526a696/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;帧藏盛会，回顾第十六届中国航展&quot;, &quot;url&quot;: &quot;https://www.news.cn/politics/20261214/a95be7948e484aa0a885fb94bef52278/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;昆明：水杉湿地景如画&quot;, &quot;url&quot;: &quot;https://www.news.cn/photo/20261213/0b238940c85d45638bac8ab6d8422dbd/c.html&quot;, &quot;date&quot;: &quot;2026-12-13&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;多地迎降雪天气&quot;, &quot;url&quot;: &quot;https://www.news.cn/photo/20261213/2d28caea481d41b78df324da37301ebc/c.html&quot;, &quot;date&quot;: &quot;2026-12-13&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;第十六届中国航展闭幕&quot;, &quot;url&quot;: &quot;https://www.news.cn/photo/20261213/3db5393793cc4889903bed7fbd6cda1f/c.html&quot;, &quot;date&quot;: &quot;2026-12-13&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;美丽中国丨雾凇映丹霞 赤壁挂琼枝&quot;, &quot;url&quot;: &quot;https://www.news.cn/photo/20261213/71988d9fb7954f2882dcd15422db4bfd/c.html&quot;, &quot;date&quot;: &quot;2026-12-13&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;生态文明&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;我国西部地区持之以恒推进全面从严治党观察&quot;, &quot;url&quot;: &quot;https://www.news.cn/politics/20261214/d23bcb22a6eb47c4b974beb042166ccf/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;围绕党的建设、干部队伍和基层治理展开，适合行政职业能力与申论政治素养积累。&quot;, &quot;tags&quot;: [&quot;党建干部&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;镜观中国·新华社国内新闻照片一周精选&quot;, &quot;url&quot;: &quot;https://www.news.cn/photo/20261212/127d280c62d243ba9777773499a280e8/c.html&quot;, &quot;date&quot;: &quot;2026-12-12&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;会宁5.8级地震：顶风冒雪 救援不停&quot;, &quot;url&quot;: &quot;https://www.news.cn/politics/20261214/70aed79194b54e7b9f311ab6b99d5f04/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;灾区道路全抢通 电力通信基本恢复&quot;, &quot;url&quot;: &quot;https://www.news.cn/politics/20261214/4661f1c5f65544159fff84da211bdb70/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;王艾甫与84份阵亡通知书&quot;, &quot;url&quot;: &quot;https://www.news.cn/politics/20261214/a03a6df63e314402ab78461e4a2a671f/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;漂洋过海20多天，为什么我们吃到的车厘子依然脆甜爆汁？&quot;, &quot;url&quot;: &quot;https://www.news.cn/fortune/20261214/300628dd49734c198a93392d3d2cc49f/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;习近平对甘肃白银市会宁县5.8级地震作出重要指示&quot;, &quot;url&quot;: &quot;https://www.news.cn/politics/leaders/20261214/0590471b05a544ada5c9aa02f7cecee6/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;学习快评丨全力做好搜救救治 妥善安置受灾群众&quot;, &quot;url&quot;: &quot;https://www.news.cn/politics/leaders/20261214/397355b0e9ab4e5bbca67c538857ba0d/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;民生社会&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;习近平同塞浦路斯总统赫里斯托祖利季斯就中塞建交55周年互致贺电&quot;, &quot;url&quot;: &quot;https://www.news.cn/politics/leaders/20261214/28cbe60c2a6b49db861c767216431c31/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;中央财办有关负责同志详解2026年中央经济工作会议精神&quot;, &quot;url&quot;: &quot;https://www.news.cn/fortune/20261214/d8afc3134b3542a3a0042a45e65cfcda/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。&quot;, &quot;tags&quot;: [&quot;经济治理&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;新华时评丨以改革之力助推转型发展&quot;, &quot;url&quot;: &quot;https://www.news.cn/politics/20261214/731e6635550745bf8bb6cad6836ebbaf/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;学习贯彻五中全会精神&quot;, &quot;url&quot;: &quot;https://www.news.cn/zt/xxgcddesjwzqh/index.html&quot;, &quot;date&quot;: &quot;最新&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;开局之年“三农”探新丨农业新质生产力发展观察&quot;, &quot;url&quot;: &quot;https://www.news.cn/politics/20261214/107959e424db465c835698011d63ac8b/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;聚焦科技自立自强、新质生产力和创新体系建设，可用于高质量发展与现代化产业体系论述。&quot;, &quot;tags&quot;: [&quot;科技强国&quot;, &quot;乡村振兴&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;消费税改革迎重要进展 部分品目征收环节后移&quot;, &quot;url&quot;: &quot;https://www.news.cn/fortune/20261214/15663eb197a54042a1a9685e96160094/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。&quot;, &quot;tags&quot;: [&quot;经济治理&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;11月金融数据出炉，释放哪些信号？&quot;, &quot;url&quot;: &quot;https://www.news.cn/fortune/20261214/4c6581f4cac44adb87592665898c5b4e/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;130多种罕见病用药进医保，将关爱进行到底&quot;, &quot;url&quot;: &quot;https://www.news.cn/politics/20261214/2ed70bcc30314ae1950b0e699fa7548a/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;民生社会&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;商务部回应美对量子、半导体领域相关物项实施出口管制&quot;, &quot;url&quot;: &quot;https://www.news.cn/fortune/20261215/ff7b032e19454f94af1057b39603a330/c.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;“省运会年”观察：走过70年，省运会如何越来越年轻&quot;, &quot;url&quot;: &quot;https://www.news.cn/sports/20261214/4ebcd44bbb00401caeefe12c71e67900/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;应对低温雨雪冰冻 多地积极行动&quot;, &quot;url&quot;: &quot;https://www.news.cn/politics/20261214/a77198574e6c47ff9a4ae207bc46ad41/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;中东部雨雪冰冻天气将持续&quot;, &quot;url&quot;: &quot;https://www.news.cn/politics/20261214/c71ea6c5909b44479c87692a5488dbee/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;交通运输部提升防御 响应 等级至二级&quot;, &quot;url&quot;: &quot;https://www.news.cn/politics/20261214/34d56f423d714ca1a796b3b0d1580a71/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;大范围雨雪天气进入最强时段 专家提示注意防寒保暖&quot;, &quot;url&quot;: &quot;https://www.news.cn/20261215/7e2a91dd7fd941a6a229fc8eb711678d/c.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;会宁地震震区全面恢复供电&quot;, &quot;url&quot;: &quot;https://www.news.cn/20261214/6c89adbd76f34b75a31c32e752041159/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;会宁5.8级地震首日：顶风冒雪 救援不停&quot;, &quot;url&quot;: &quot;https://www.news.cn/20261214/4dd1bf3ac16e44d4bd1b178dc23fe243/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;也门胡塞武装对沙特吉达港发出袭击警告&quot;, &quot;url&quot;: &quot;https://www.news.cn/20261214/782c12a4d6c84cf886b5f826a9407408/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;沙特首都利雅得传出爆炸声&quot;, &quot;url&quot;: &quot;https://www.news.cn/20261214/319be5ea2e8e475988efbc6be6ae2c78/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;会宁5.8级地震灾区道路全部抢通 电力通信基本恢复&quot;, &quot;url&quot;: &quot;https://www.news.cn/20261214/b87c802b96df46d2aa0b9bee36cc94b1/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;中国宋庆龄基金会向会宁5.8级地震灾区捐赠御寒冬衣和资金&quot;, &quot;url&quot;: &quot;https://www.news.cn/20261214/ad1626ed18d4408ca8311744ca81f8ee/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;保险业积极做好会宁地震理赔保障工作&quot;, &quot;url&quot;: &quot;https://www.news.cn/20261214/3f5f161cdb50411da66e2a90e63380ae/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;欧盟以网络攻击为由制裁伊朗3名个人和1个实体&quot;, &quot;url&quot;: &quot;https://www.news.cn/20261214/ea8232cf9dca4bbd9f703f49aa683381/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;曼城财务违规案上诉开始审理&quot;, &quot;url&quot;: &quot;https://www.news.cn/20261214/5407949bad804ee4b837e82faeca45e3/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;新华社&quot;, &quot;category&quot;: &quot;首页要闻&quot;, &quot;title&quot;: &quot;俄国防部宣布将在节日期间停火3次&quot;, &quot;url&quot;: &quot;https://www.news.cn/20261214/4962b4e198284d18bee291da39a1df94/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自新华社的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;中国政府网&quot;, &quot;category&quot;: &quot;要闻&quot;, &quot;title&quot;: &quot;刘国中赶赴甘肃、宁夏指导抗震救灾工作时强调 全力开展救援救助和伤员救治 千方百计保障群众安全温暖过冬&quot;, &quot;url&quot;: &quot;https://www.gov.cn/yaowen/liebiao/202612/content_7088784.htm&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;关注极端天气、防灾减灾和应急治理，适合积累“人民至上、生命至上”和基层动员素材。&quot;, &quot;tags&quot;: [&quot;防汛救灾&quot;, &quot;民生社会&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;中国政府网&quot;, &quot;category&quot;: &quot;要闻&quot;, &quot;title&quot;: &quot;刘国中在江苏调研时强调 全力抓好岁末年初安全生产工作 切实保障人民群众生命财产安全&quot;, &quot;url&quot;: &quot;https://www.gov.cn/yaowen/liebiao/202612/content_7088771.htm&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;体现依法行政、制度建设和风险治理，可用于法治政府与治理现代化相关题目。&quot;, &quot;tags&quot;: [&quot;法治治理&quot;, &quot;民生社会&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;中国政府网&quot;, &quot;category&quot;: &quot;要闻&quot;, &quot;title&quot;: &quot;习近平主席特使谌贻琴将出席泰国诗丽吉王太后葬礼&quot;, &quot;url&quot;: &quot;https://www.gov.cn/yaowen/liebiao/202612/content_7088742.htm&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自中国政府网的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;中国政府网&quot;, &quot;category&quot;: &quot;要闻&quot;, &quot;title&quot;: &quot;以中国之稳 应世界之变&quot;, &quot;url&quot;: &quot;https://www.gov.cn/yaowen/liebiao/202612/content_7088705.htm&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;关注国际形势、中国外交和全球治理，可用于时政常识与国际关系素材。&quot;, &quot;tags&quot;: [&quot;国际关系&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;中国政府网&quot;, &quot;category&quot;: &quot;要闻&quot;, &quot;title&quot;: &quot;在实践中总结经验、把握规律&quot;, &quot;url&quot;: &quot;https://www.gov.cn/yaowen/liebiao/202612/content_7088702.htm&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自中国政府网的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;中国政府网&quot;, &quot;category&quot;: &quot;要闻&quot;, &quot;title&quot;: &quot;从“机遇清单”看“确定性红利”——中国经济的机遇与贡献&quot;, &quot;url&quot;: &quot;https://www.gov.cn/yaowen/liebiao/202612/content_7088700.htm&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。&quot;, &quot;tags&quot;: [&quot;经济治理&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;中国政府网&quot;, &quot;category&quot;: &quot;要闻&quot;, &quot;title&quot;: &quot;从APEC到G20，全球经济治理的中国答卷&quot;, &quot;url&quot;: &quot;https://www.gov.cn/yaowen/liebiao/202612/content_7088676.htm&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。&quot;, &quot;tags&quot;: [&quot;经济治理&quot;, &quot;国际关系&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;中国政府网&quot;, &quot;category&quot;: &quot;要闻&quot;, &quot;title&quot;: &quot;人民日报评论员：更好统筹发展和安全——论学习贯彻中央经济工作会议精神&quot;, &quot;url&quot;: &quot;https://www.gov.cn/yaowen/liebiao/202612/content_7088673.htm&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。&quot;, &quot;tags&quot;: [&quot;经济治理&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;中国政府网&quot;, &quot;category&quot;: &quot;要闻&quot;, &quot;title&quot;: &quot;推动经济转型发展——论学习贯彻中央经济工作会议精神&quot;, &quot;url&quot;: &quot;https://www.gov.cn/yaowen/liebiao/202612/content_7088659.htm&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。&quot;, &quot;tags&quot;: [&quot;经济治理&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;中国政府网&quot;, &quot;category&quot;: &quot;要闻&quot;, &quot;title&quot;: &quot;高翔：增强党内法规制度执行力&quot;, &quot;url&quot;: &quot;https://www.gov.cn/yaowen/liebiao/202612/content_7088651.htm&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自中国政府网的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;中国政府网&quot;, &quot;category&quot;: &quot;要闻&quot;, &quot;title&quot;: &quot;以实干实效扎实推进中国式现代化——中央经济工作会议激励广大干部群众砥砺奋进启新程&quot;, &quot;url&quot;: &quot;https://www.gov.cn/yaowen/liebiao/202612/content_7088636.htm&quot;, &quot;date&quot;: &quot;2026-12-13&quot;, &quot;summary&quot;: &quot;关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。&quot;, &quot;tags&quot;: [&quot;经济治理&quot;, &quot;民生社会&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;中国政府网&quot;, &quot;category&quot;: &quot;要闻&quot;, &quot;title&quot;: &quot;习近平离京赴迈阿密出席二十国集团领导人第二十一次峰会&quot;, &quot;url&quot;: &quot;https://tv.cctv.com/2026/12/13/VIDEhcVWGjMKXT0r38ZVnQkF261213.shtml&quot;, &quot;date&quot;: &quot;2026-12-13&quot;, &quot;summary&quot;: &quot;来自中国政府网的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;中国政府网&quot;, &quot;category&quot;: &quot;要闻&quot;, &quot;title&quot;: &quot;中共中央、国务院在南京举行2026年南京大屠杀死难者国家公祭仪式&quot;, &quot;url&quot;: &quot;https://tv.cctv.com/2026/12/13/VIDEs2KzOUWd3r0w6hfHGWcg261213.shtml&quot;, &quot;date&quot;: &quot;2026-12-13&quot;, &quot;summary&quot;: &quot;来自中国政府网的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;中国政府网&quot;, &quot;category&quot;: &quot;要闻&quot;, &quot;title&quot;: &quot;中共中央、国务院在南京举行2026年南京大屠杀死难者国家公祭仪式 刘国中出席并讲话&quot;, &quot;url&quot;: &quot;https://www.gov.cn/yaowen/liebiao/202612/content_7088626.htm&quot;, &quot;date&quot;: &quot;2026-12-13&quot;, &quot;summary&quot;: &quot;来自中国政府网的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;中国政府网&quot;, &quot;category&quot;: &quot;要闻&quot;, &quot;title&quot;: &quot;人民日报评论员：着力推动经济转型发展——论学习贯彻中央经济工作会议精神&quot;, &quot;url&quot;: &quot;https://www.gov.cn/yaowen/liebiao/202612/content_7088617.htm&quot;, &quot;date&quot;: &quot;2026-12-13&quot;, &quot;summary&quot;: &quot;关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。&quot;, &quot;tags&quot;: [&quot;经济治理&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;中国政府网&quot;, &quot;category&quot;: &quot;要闻&quot;, &quot;title&quot;: &quot;把握主动锐意进取做好明年经济工作——中央经济工作会议激励社会各界实干笃行谱新篇&quot;, &quot;url&quot;: &quot;https://www.gov.cn/yaowen/liebiao/202612/content_7088612.htm&quot;, &quot;date&quot;: &quot;2026-12-13&quot;, &quot;summary&quot;: &quot;关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。&quot;, &quot;tags&quot;: [&quot;经济治理&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;中国政府网&quot;, &quot;category&quot;: &quot;要闻&quot;, &quot;title&quot;: &quot;新华社评论员：把内需潜力变为发展势能——论学习贯彻中央经济工作会议精神&quot;, &quot;url&quot;: &quot;https://www.gov.cn/yaowen/liebiao/202612/content_7088606.htm&quot;, &quot;date&quot;: &quot;2026-12-12&quot;, &quot;summary&quot;: &quot;关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。&quot;, &quot;tags&quot;: [&quot;经济治理&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;中国政府网&quot;, &quot;category&quot;: &quot;要闻&quot;, &quot;title&quot;: &quot;积聚动能 共享机遇——国际人士瞩目中央经济工作会议为世界发展注入稳定性&quot;, &quot;url&quot;: &quot;https://www.gov.cn/yaowen/liebiao/202612/content_7088595.htm&quot;, &quot;date&quot;: &quot;2026-12-12&quot;, &quot;summary&quot;: &quot;关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。&quot;, &quot;tags&quot;: [&quot;经济治理&quot;, &quot;国际关系&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;中国政府网&quot;, &quot;category&quot;: &quot;最新政策&quot;, &quot;title&quot;: &quot;跨境赌博防治条例&quot;, &quot;url&quot;: &quot;https://www.gov.cn/zhengce/content/202611/content_7087643.htm&quot;, &quot;date&quot;: &quot;2026-11-30&quot;, &quot;summary&quot;: &quot;体现依法行政、制度建设和风险治理，可用于法治政府与治理现代化相关题目。&quot;, &quot;tags&quot;: [&quot;法治治理&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;中国政府网&quot;, &quot;category&quot;: &quot;最新政策&quot;, &quot;title&quot;: &quot;中共中央印发《中国共产党地方委员会工作条例》&quot;, &quot;url&quot;: &quot;https://www.gov.cn/zhengce/202611/content_7086080.htm&quot;, &quot;date&quot;: &quot;2026-11-15&quot;, &quot;summary&quot;: &quot;体现依法行政、制度建设和风险治理，可用于法治政府与治理现代化相关题目。&quot;, &quot;tags&quot;: [&quot;法治治理&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;中国政府网&quot;, &quot;category&quot;: &quot;最新政策&quot;, &quot;title&quot;: &quot;基金会管理条例&quot;, &quot;url&quot;: &quot;https://www.gov.cn/zhengce/content/202611/content_7085661.htm&quot;, &quot;date&quot;: &quot;2026-11-10&quot;, &quot;summary&quot;: &quot;体现依法行政、制度建设和风险治理，可用于法治政府与治理现代化相关题目。&quot;, &quot;tags&quot;: [&quot;法治治理&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;中国政府网&quot;, &quot;category&quot;: &quot;最新政策&quot;, &quot;title&quot;: &quot;中医药传统知识保护条例&quot;, &quot;url&quot;: &quot;https://www.gov.cn/zhengce/content/202611/content_7085591.htm&quot;, &quot;date&quot;: &quot;2026-11-09&quot;, &quot;summary&quot;: &quot;体现依法行政、制度建设和风险治理，可用于法治政府与治理现代化相关题目。&quot;, &quot;tags&quot;: [&quot;法治治理&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;中国政府网&quot;, &quot;category&quot;: &quot;最新政策&quot;, &quot;title&quot;: &quot;中共中央发出通知 部署党的二十一大代表选举工作&quot;, &quot;url&quot;: &quot;https://www.gov.cn/zhengce/202611/content_7085529.htm&quot;, &quot;date&quot;: &quot;2026-11-07&quot;, &quot;summary&quot;: &quot;来自中国政府网的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;中国政府网&quot;, &quot;category&quot;: &quot;最新政策&quot;, &quot;title&quot;: &quot;事业单位登记管理条例&quot;, &quot;url&quot;: &quot;https://www.gov.cn/zhengce/content/202610/content_7084279.htm&quot;, &quot;date&quot;: &quot;2026-10-26&quot;, &quot;summary&quot;: &quot;体现依法行政、制度建设和风险治理，可用于法治政府与治理现代化相关题目。&quot;, &quot;tags&quot;: [&quot;法治治理&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;中国政府网&quot;, &quot;category&quot;: &quot;最新政策&quot;, &quot;title&quot;: &quot;国家统计局职能配置、内设机构和人员编制规定&quot;, &quot;url&quot;: &quot;https://www.gov.cn/zhengce/202611/content_7085350.htm&quot;, &quot;date&quot;: &quot;2026-11-06&quot;, &quot;summary&quot;: &quot;体现依法行政、制度建设和风险治理，可用于法治政府与治理现代化相关题目。&quot;, &quot;tags&quot;: [&quot;法治治理&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;求是&quot;, &quot;category&quot;: &quot;理论要闻&quot;, &quot;title&quot;: &quot;体系化学理化研究阐释&quot;, &quot;url&quot;: &quot;https://www.qstheory.cn/v9zhuanqu/zhuanqu/qsxlyj/index.htm&quot;, &quot;date&quot;: &quot;最新&quot;, &quot;summary&quot;: &quot;来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;求是&quot;, &quot;category&quot;: &quot;理论要闻&quot;, &quot;title&quot;: &quot;特朗普连发两帖欢迎&quot;, &quot;url&quot;: &quot;https://www.qstheory.cn/20261214/f381b10e953f4719993d543bb38f0e3f/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;求是&quot;, &quot;category&quot;: &quot;理论要闻&quot;, &quot;title&quot;: &quot;习近平：使互联网成为思想引领、道德培育、文化传承的重要阵地&quot;, &quot;url&quot;: &quot;https://www.qstheory.cn/20261129/0d1d62b163854c30a83130ce6cb6bb6e/c.html&quot;, &quot;date&quot;: &quot;2026-11-29&quot;, &quot;summary&quot;: &quot;来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;求是&quot;, &quot;category&quot;: &quot;理论要闻&quot;, &quot;title&quot;: &quot;以网络生态治理更好服务国家造福人民&quot;, &quot;url&quot;: &quot;https://www.qstheory.cn/20261129/d5270e0950184b6a9f5d165a69e3c948/c.html&quot;, &quot;date&quot;: &quot;2026-11-29&quot;, &quot;summary&quot;: &quot;来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;生态文明&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;求是&quot;, &quot;category&quot;: &quot;理论要闻&quot;, &quot;title&quot;: &quot;新华社快讯：习近平会见德国总理默茨&quot;, &quot;url&quot;: &quot;https://www.qstheory.cn/20261214/96e7d221f2ed44c9b3f7a2ee66e3fc2c/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;求是&quot;, &quot;category&quot;: &quot;理论要闻&quot;, &quot;title&quot;: &quot;新华社快讯：习近平会见欧洲理事会主席科斯塔和欧盟委员会主席冯德莱恩&quot;, &quot;url&quot;: &quot;https://www.qstheory.cn/20261214/efb33fc35b4d4e50807c28fa8aeb0f71/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;求是&quot;, &quot;category&quot;: &quot;理论要闻&quot;, &quot;title&quot;: &quot;关注统一大市场建设 | 综合施策破解同质化竞争难题&quot;, &quot;url&quot;: &quot;https://www.qstheory.cn/20261129/5e76cf702d594673acfe3a73e0c563d4/c.html&quot;, &quot;date&quot;: &quot;2026-11-29&quot;, &quot;summary&quot;: &quot;来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;求是&quot;, &quot;category&quot;: &quot;理论要闻&quot;, &quot;title&quot;: &quot;处于十字路口的全球气候治理&quot;, &quot;url&quot;: &quot;https://www.qstheory.cn/20261129/caf1b41880204a22abc938f1978ddd10/c.html&quot;, &quot;date&quot;: &quot;2026-11-29&quot;, &quot;summary&quot;: &quot;关注国际形势、中国外交和全球治理，可用于时政常识与国际关系素材。&quot;, &quot;tags&quot;: [&quot;国际关系&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;求是&quot;, &quot;category&quot;: &quot;理论要闻&quot;, &quot;title&quot;: &quot;四川党的建设 |&quot;, &quot;url&quot;: &quot;https://www.qstheory.cn/qsh/dfdk/scdj/df/index.htm&quot;, &quot;date&quot;: &quot;最新&quot;, &quot;summary&quot;: &quot;来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;求是&quot;, &quot;category&quot;: &quot;理论要闻&quot;, &quot;title&quot;: &quot;让流动党员“天涯若比邻”&quot;, &quot;url&quot;: &quot;https://www.qstheory.cn/20261207/75fa4b2d1ee84e5aa8d6e73af0c2e9ed/c.html&quot;, &quot;date&quot;: &quot;2026-12-07&quot;, &quot;summary&quot;: &quot;围绕党的建设、干部队伍和基层治理展开，适合行政职业能力与申论政治素养积累。&quot;, &quot;tags&quot;: [&quot;党建干部&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;求是&quot;, &quot;category&quot;: &quot;理论要闻&quot;, &quot;title&quot;: &quot;增强党内法规制度执行力&quot;, &quot;url&quot;: &quot;https://www.qstheory.cn/20261214/08a3ed9c3ad04390a7b87e602d817013/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;求是&quot;, &quot;category&quot;: &quot;理论要闻&quot;, &quot;title&quot;: &quot;巨力：打好全国统一大市场建设攻坚战&quot;, &quot;url&quot;: &quot;https://www.qstheory.cn/20261129/40ebc918da594519982aab1bec112020/c.html&quot;, &quot;date&quot;: &quot;2026-11-29&quot;, &quot;summary&quot;: &quot;来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;求是&quot;, &quot;category&quot;: &quot;理论要闻&quot;, &quot;title&quot;: &quot;文化中国 | 推动新大众文艺健康发展&quot;, &quot;url&quot;: &quot;https://www.qstheory.cn/20261129/0fd37b53b7014ad7a1b658ebc8bcb2df/c.html&quot;, &quot;date&quot;: &quot;2026-11-29&quot;, &quot;summary&quot;: &quot;来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;民生社会&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;求是&quot;, &quot;category&quot;: &quot;理论要闻&quot;, &quot;title&quot;: &quot;学习问答 | 如何理解坚持用严明的纪律管全党治全党&quot;, &quot;url&quot;: &quot;https://www.qstheory.cn/20261129/87e83e4a7c1a4e0faac0405130a4adea/c.html&quot;, &quot;date&quot;: &quot;2026-11-29&quot;, &quot;summary&quot;: &quot;来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;求是&quot;, &quot;category&quot;: &quot;理论要闻&quot;, &quot;title&quot;: &quot;珍爱和平 砥砺奋进——全国各地举行南京大屠杀死难者国家公祭日悼念活动&quot;, &quot;url&quot;: &quot;https://www.qstheory.cn/20261214/992e94dbe1fd4f60b84fee1573289444/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;求是&quot;, &quot;category&quot;: &quot;理论要闻&quot;, &quot;title&quot;: &quot;农业农村部部署行动应对超强厄尔尼诺&quot;, &quot;url&quot;: &quot;https://www.qstheory.cn/20261214/eac818c2c24a4bfe92e921bcbb69743f/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;乡村振兴&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;求是&quot;, &quot;category&quot;: &quot;理论要闻&quot;, &quot;title&quot;: &quot;中国侨联海外华文媒体采访活动走进广西&quot;, &quot;url&quot;: &quot;https://www.qstheory.cn/20261214/b70172e69794431f978d794ed90c2860/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;求是&quot;, &quot;category&quot;: &quot;理论要闻&quot;, &quot;title&quot;: &quot;黄河进入本年度封河关键期&quot;, &quot;url&quot;: &quot;https://www.qstheory.cn/20261214/f3028784efea481faaa6a9a524c027da/c.html&quot;, &quot;date&quot;: &quot;2026-12-14&quot;, &quot;summary&quot;: &quot;来自求是的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;调研基地巡礼&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/diaoyanjidixunli/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;社情民意调查&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/sheqingminyidiaocha/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;走近民族品牌&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/gongchengjieshao/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;新时代新气象新篇章&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/shendujujiao/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;改革开放40年&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/gaigekaifang/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;2019全国两会&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/quanguolianghui/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;新中国成立70周年&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/qishizhounian/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;不忘初心牢记使命&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/bwcxljsm/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;学习站·时政学习&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/quzhou/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;学习站·郑州二七&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/zhegnzhouerqi/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;学习站·株洲&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/zhuzhou/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;学习站·温州龙湾&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/longwan/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;学习站·温州鹿城&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/lucheng/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;学习站·北京&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/xxz-bj/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;学习站·浙江&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/xxz-zj/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;学习站·山东&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/xxz-sd/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;学习站·四川&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/xxz-sc/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;学习站·福建&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/xxz-fj/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;学习站·广东&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/xxz-gd/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;学习站·陕西&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/xxz-sx/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;学习站·重庆&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/xxz-cq/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;学习站·贵州&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/xxz-gz/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;学习站·新疆&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/xxz-xj/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;学习站·内蒙古&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/xxz-nmg/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;学习站·辽宁&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/xxz-ln/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;学习站·河北&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/xxz-hb/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;学习站·安徽&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/xxz-ah/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;绿水青山就是金山银山&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/lsqsjsjsys/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;上海市情&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;奋进新征程 建功新时代&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/xinzhengcheng/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;聚焦生活服务业数字化&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/shuzihua/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。&quot;, &quot;tags&quot;: [&quot;经济治理&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;举起手机改变家乡&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/fanxianggushi/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;健康中国·大家谈&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/jiankangzhongguo/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;民生社会&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;短视频直播助力数字乡村&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/zlxczx/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;乡村振兴&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;半月谈&quot;, &quot;category&quot;: &quot;时政与基层&quot;, &quot;title&quot;: &quot;奋进强国路 阔步新征程&quot;, &quot;url&quot;: &quot;http://www.banyuetan.org/byt/xyesd/index.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;来自半月谈的最新报道，建议结合原文提炼背景、措施、成效和启示。&quot;, &quot;tags&quot;: [&quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;南方周末&quot;, &quot;category&quot;: &quot;首页推荐&quot;, &quot;title&quot;: &quot;南方周末经济新闻部招聘记者&quot;, &quot;url&quot;: &quot;https://www.infzm.com/contents/328757?source=133&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。&quot;, &quot;tags&quot;: [&quot;经济治理&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;澎湃新闻&quot;, &quot;category&quot;: &quot;时事&quot;, &quot;title&quot;: &quot;上海卫健委发文加强门诊医师出诊管理，明确主任医师、副主任医师出诊次数&quot;, &quot;url&quot;: &quot;https://m.thepaper.cn/newsDetail_forward_34695177&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;聚焦上海市情、五个中心建设和长三角一体化，可纳入上海公考地方治理案例库。&quot;, &quot;tags&quot;: [&quot;上海市情&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;澎湃新闻&quot;, &quot;category&quot;: &quot;时事&quot;, &quot;title&quot;: &quot;上海市政府召开经济形势专家座谈会，听取对做好明年上海经济工作的意见建议&quot;, &quot;url&quot;: &quot;https://m.thepaper.cn/newsDetail_forward_34698015&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;聚焦上海市情、五个中心建设和长三角一体化，可纳入上海公考地方治理案例库。&quot;, &quot;tags&quot;: [&quot;经济治理&quot;, &quot;上海市情&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;澎湃新闻&quot;, &quot;category&quot;: &quot;时事&quot;, &quot;title&quot;: &quot;人民日报评论员：推进百年变局下高水平对外开放——论学习贯彻中央经济工作会议精神&quot;, &quot;url&quot;: &quot;https://m.thepaper.cn/newsDetail_forward_34697428&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;关注宏观经济运行、产业政策和市场活力，可用于经济治理与高质量发展考点。&quot;, &quot;tags&quot;: [&quot;经济治理&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;&quot;}, {&quot;source&quot;: &quot;长三角一体化&quot;, &quot;category&quot;: &quot;最新动态&quot;, &quot;title&quot;: &quot;长三角一体化检索受限：HTTPError&quot;, &quot;url&quot;: &quot;https://www.shio.gov.cn/nw-sh/iic.html&quot;, &quot;date&quot;: &quot;2026-12-15&quot;, &quot;summary&quot;: &quot;聚焦上海市情、五个中心建设和长三角一体化，可纳入上海公考地方治理案例库。&quot;, &quot;tags&quot;: [&quot;长三角一体化&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;来源页面本次请求失败，保留入口便于手动复核。&quot;}, {&quot;source&quot;: &quot;五个中心建设&quot;, &quot;category&quot;: &quot;上海市情&quot;, &quot;title&quot;: &quot;上海推进国际经济、金融、贸易、航运、科技创新中心建设&quot;, &quot;url&quot;: &quot;https://www.shanghai.gov.cn/nw12344/&quot;, &quot;date&quot;: &quot;最新&quot;, &quot;summary&quot;: &quot;聚焦科技自立自强、新质生产力和创新体系建设，可用于高质量发展与现代化产业体系论述。&quot;, &quot;tags&quot;: [&quot;科技强国&quot;, &quot;经济治理&quot;, &quot;上海市情&quot;, &quot;国际关系&quot;], &quot;note&quot;: &quot;上海市政府要闻动态，需点开核验具体条目。&quot;}, {&quot;source&quot;: &quot;专题&quot;, &quot;category&quot;: &quot;重点专题&quot;, &quot;title&quot;: &quot;深入学习贯彻习近平党建思想&quot;, &quot;url&quot;: &quot;https://www.news.cn/politics/&quot;, &quot;date&quot;: &quot;最新&quot;, &quot;summary&quot;: &quot;围绕党的建设、干部队伍和基层治理展开，适合行政职业能力与申论政治素养积累。&quot;, &quot;tags&quot;: [&quot;党建干部&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;新华社/求是等站点共同设置的重点专题。&quot;}, {&quot;source&quot;: &quot;专题&quot;, &quot;category&quot;: &quot;重点专题&quot;, &quot;title&quot;: &quot;树立和践行正确政绩观&quot;, &quot;url&quot;: &quot;https://www.news.cn/&quot;, &quot;date&quot;: &quot;最新&quot;, &quot;summary&quot;: &quot;围绕党的建设、干部队伍和基层治理展开，适合行政职业能力与申论政治素养积累。&quot;, &quot;tags&quot;: [&quot;党建干部&quot;, &quot;申论素材&quot;], &quot;note&quot;: &quot;适合公考申论长期积累。&quot;}]</script>
+  <script>
+    const search = document.querySelector('#search');
+    const reset = document.querySelector('#reset');
+    const chips = [...document.querySelectorAll('.chip')];
+    const items = [...document.querySelectorAll('.item')];
+    const sections = [...document.querySelectorAll('.source-section')];
+    const empty = document.querySelector('#empty');
+    let activeTag = '';
+
+    function applyFilter() {
+      const query = search.value.trim().toLowerCase();
+      let visibleCount = 0;
+      for (const item of items) {
+        const haystack = item.innerText.toLowerCase();
+        const tagMatch = !activeTag || item.dataset.tags.includes(activeTag);
+        const queryMatch = !query || haystack.includes(query);
+        const show = tagMatch && queryMatch;
+        item.hidden = !show;
+        if (show) visibleCount += 1;
+      }
+      for (const section of sections) {
+        const visibleItems = [...section.querySelectorAll('.item')].some(item => !item.hidden);
+        section.hidden = !visibleItems;
+      }
+      empty.style.display = visibleCount ? 'none' : 'block';
+    }
+    search.addEventListener('input', applyFilter);
+    reset.addEventListener('click', () => {
+      search.value = '';
+      activeTag = '';
+      chips.forEach(chip => chip.classList.remove('active'));
+      applyFilter();
+    });
+    chips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        activeTag = activeTag === chip.dataset.tag ? '' : chip.dataset.tag;
+        chips.forEach(c => c.classList.toggle('active', c.dataset.tag === activeTag));
+        applyFilter();
+      });
+    });
+  </script>
+</body>
+</html>
